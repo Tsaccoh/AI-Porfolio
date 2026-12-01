@@ -1,0 +1,1112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="AI portfolio of Tigidankay &ldquo;TK&rdquo; Saccoh, J.D. Candidate at Howard University School of Law: six AI tools, from antitrust research to everyday productivity.">
+<meta property="og:title" content="Tigidankay Saccoh | AI Portfolio">
+<meta property="og:description" content="Six AI tools built by TK Saccoh, J.D. Candidate at Howard University School of Law.">
+<meta property="og:image" content="images/headshot.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230C3B66'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' font-weight='600' fill='white' text-anchor='middle'%3ETS%3C/text%3E%3C/svg%3E">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0}
+img{max-width:100%}
+[hidden]{display:none!important}
+</style>
+<title>Tigidankay Saccoh | AI Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Layout: title page, profile beside a table of exhibits, then exhibit sheets with a link rail */
+  --paper:#F2F4F6; --sheet:#FFFFFF; --rail:#F8F9FB; --ink:#16202C; --lede:#26313D; --muted:#556170;
+  --rule:#CDD4DC; --rule-soft:#E4E8ED; --navy:#0C3B66; --on-navy:#FFFFFF; --red:#A8233A; --bar:rgba(242,244,246,.94);
+  --hero:#0C3B66; --hero-2:#0F477A; --navy-deep:#0A2E52; --hero-ink:#FFFFFF; --hero-soft:#C9DAEC; --hero-rule:rgba(255,255,255,.22); --hero-accent:#F2C14E;
+  --serif:"Newsreader", Georgia, "Times New Roman", serif;
+  --sans:"Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --gutter:clamp(16px, 4vw, 40px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#0F151D; --sheet:#161E28; --rail:#131A23; --ink:#E7ECF2; --lede:#CBD3DD; --muted:#93A0B0;
+  --rule:#2C3846; --rule-soft:#222C38; --navy:#8DB8E8; --on-navy:#0F151D; --red:#F0798C; --bar:rgba(15,21,29,.92); --hero:#0B2440; --hero-2:#0E2C4D; --navy-deep:#0A2E52; color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --paper:#0F151D; --sheet:#161E28; --rail:#131A23; --ink:#E7ECF2; --lede:#CBD3DD; --muted:#93A0B0;
+  --rule:#2C3846; --rule-soft:#222C38; --navy:#8DB8E8; --on-navy:#0F151D; --red:#F0798C; --bar:rgba(15,21,29,.92); --hero:#0B2440; --hero-2:#0E2C4D; --navy-deep:#0A2E52; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:19px;line-height:1.6;font-optical-sizing:auto}
+a{color:var(--navy);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--red)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:2px}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(var(--gutter), env(safe-area-inset-left,0px));padding-right:max(var(--gutter), env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--paper)}
+
+/* Top bar */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bar);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:52px;font-family:var(--sans);font-size:14px}
+.bar .mono{font-family:var(--serif);font-size:20px;font-weight:600;color:var(--ink);text-decoration:none;letter-spacing:.01em;white-space:nowrap;flex:none}
+.bar nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.bar nav::-webkit-scrollbar{display:none}
+.bar nav a{flex:none;text-decoration:none;color:var(--muted);padding:6px 9px;border-radius:4px;font-weight:500}
+.bar nav a:hover{background:var(--sheet);color:var(--navy)}
+
+/* Title page */
+.title-page{padding:clamp(48px,9vw,110px) 0 clamp(40px,6vw,72px);border-bottom:1px solid var(--rule)}
+.caption{font-family:var(--sans);font-size:15px;color:var(--muted);margin:0 0 18px}
+.caption b{color:var(--red);font-weight:600}
+h1{font-family:var(--serif);font-weight:300;font-size:clamp(46px,9.5vw,118px);line-height:.98;letter-spacing:-.02em;margin:0 0 34px;max-width:11ch}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:0;border-top:2px solid var(--ink)}
+.facts div{padding:14px 18px 4px 0;border-right:1px solid var(--rule);margin-right:18px}
+.facts div:last-child{border-right:0;margin-right:0}
+.facts dt{font-family:var(--sans);font-size:13px;color:var(--muted);margin-bottom:4px}
+.facts dd{margin:0;font-size:18px;line-height:1.35}
+@media (max-width:820px){
+  .facts{grid-template-columns:1fr 1fr}
+  .facts div{border-right:0;margin-right:0;border-bottom:1px solid var(--rule);padding-bottom:12px}
+}
+@media (max-width:420px){.facts{grid-template-columns:1fr}}
+
+/* Profile + table of exhibits */
+.opening{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);padding:clamp(44px,7vw,84px) 0}
+@media (max-width:900px){.opening{grid-template-columns:1fr}}
+h2.sec{font-family:var(--serif);font-weight:500;font-size:clamp(28px,3.4vw,36px);line-height:1.15;margin:0 0 20px}
+.profile p{margin:0;max-width:62ch}
+.profile p::first-letter{font-size:3.3em;float:left;line-height:.82;padding:6px 10px 0 0;color:var(--navy);font-weight:500}
+.toc{background:var(--sheet);border:1px solid var(--rule);padding:28px clamp(20px,3vw,32px) 22px;align-self:start}
+.toc h2{font-size:24px;margin-bottom:14px;text-align:center}
+.toc ol{list-style:none;margin:0;padding:0;font-size:18px}
+.toc li a{display:flex;align-items:baseline;gap:8px;padding:8px 0;color:var(--ink);text-decoration:none}
+.toc li a:hover .t{color:var(--red)}
+.toc .n{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--navy);flex:none;width:72px}
+.toc .t{flex:none;max-width:68%}
+.toc .lead{flex:1;border-bottom:2px dotted var(--rule);transform:translateY(-5px);min-width:14px}
+.toc .k{flex:none;font-family:var(--sans);font-size:13px;color:var(--muted)}
+
+/* Exhibits */
+.exhibit{background:var(--sheet);border:1px solid var(--rule);margin:0 0 clamp(28px,4vw,48px);scroll-margin-top:70px}
+.ex-head{display:grid;grid-template-columns:auto 1fr;gap:clamp(18px,3vw,36px);align-items:start;padding:clamp(26px,4vw,48px) clamp(20px,4vw,48px) clamp(20px,3vw,32px);border-bottom:1px solid var(--rule)}
+.sticker{width:96px;border:2px solid var(--navy);border-radius:10px;background:var(--sheet);text-align:center;transform:rotate(-4deg);box-shadow:0 2px 0 var(--rule);margin-top:6px}
+.sticker span{display:block;font-family:var(--sans);font-size:11px;font-weight:700;letter-spacing:.14em;color:var(--on-navy);background:var(--navy);padding:5px 0 4px;border-radius:7px 7px 0 0}
+.sticker b{display:block;font-family:var(--serif);font-weight:500;font-size:44px;line-height:1;padding:8px 0 4px;color:var(--navy)}
+.sticker i{display:block;height:1px;background:var(--rule);margin:0 14px 10px}
+.ex-head h2{font-family:var(--serif);font-weight:500;font-size:clamp(30px,4.4vw,50px);line-height:1.05;letter-spacing:-.01em;margin:0 0 14px}
+.ex-head .lede{font-size:clamp(19px,2vw,22px);line-height:1.5;margin:0;max-width:60ch;color:var(--lede)}
+.ex-head .lede .num{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--red);margin-right:6px}
+@media (max-width:600px){
+  .ex-head{grid-template-columns:1fr}
+  .sticker{width:78px}
+  .sticker b{font-size:34px}
+}
+.ex-body{display:grid;grid-template-columns:320px minmax(0,1fr);gap:0}
+@media (max-width:960px){.ex-body{grid-template-columns:1fr}}
+.ex-body aside{padding:clamp(22px,3vw,36px);border-right:1px solid var(--rule);background:var(--rail)}
+@media (max-width:960px){.ex-body aside{border-right:0;border-bottom:1px solid var(--rule)}}
+.aside-in{position:sticky;top:76px}
+.aside-in h3{font-family:var(--sans);font-size:14px;font-weight:600;margin:0 0 12px;color:var(--muted)}
+.btn{display:block;font-family:var(--sans);font-size:15px;font-weight:600;text-decoration:none;padding:12px 14px;border-radius:6px;margin-bottom:10px;border:1.5px solid var(--navy);color:var(--navy);background:var(--sheet);overflow-wrap:anywhere}
+.btn.primary{background:var(--navy);color:var(--on-navy)}
+.btn:hover{border-color:var(--red);background:var(--red);color:var(--on-navy)}
+.btn small{display:block;font-weight:400;font-size:12.5px;opacity:.85;margin-top:2px}
+.note{font-family:var(--sans);font-size:13.5px;line-height:1.5;color:var(--muted);margin:4px 0 14px}
+figure.shot{margin:18px 0 0;border:1px solid var(--rule);background:#fff;border-radius:6px;overflow:hidden}
+figure.shot img{display:block;width:100%;height:auto;max-height:520px;object-fit:cover;object-position:top}
+figure.shot figcaption{font-family:var(--sans);font-size:12.5px;color:var(--muted);padding:8px 10px;border-top:1px solid var(--rule)}
+.sections{padding:clamp(22px,3vw,40px) clamp(20px,4vw,48px) clamp(26px,3vw,44px)}
+.sections section{display:grid;grid-template-columns:56px minmax(0,1fr);gap:0 8px;padding:18px 0;border-bottom:1px solid var(--rule-soft)}
+.sections section:last-child{border-bottom:0}
+.sections .num{font-family:var(--serif);font-size:20px;color:var(--red);font-weight:500;padding-top:2px}
+.sections h3{font-family:var(--serif);font-size:23px;font-weight:600;margin:0 0 8px;line-height:1.25}
+.sections p{margin:0 0 12px;max-width:66ch}
+.sections p:last-child{margin-bottom:0}
+@media (max-width:600px){
+  body{font-size:18px}
+  .sections section{grid-template-columns:1fr}
+  .sections .num{padding:0;font-size:16px}
+}
+
+footer{padding:40px 0 64px;font-family:var(--sans);font-size:14.5px;color:var(--muted)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:2px solid var(--ink);padding-top:20px}
+
+/* Tool grid */
+.opening{grid-template-columns:1fr;padding-bottom:0}
+.tools{padding:clamp(36px,6vw,72px) 0 clamp(56px,8vw,96px);scroll-margin-top:70px}
+h2.big{font-size:clamp(34px,5.4vw,60px);font-weight:400;letter-spacing:-.015em;text-wrap:balance;margin-bottom:8px}
+.hint{font-family:var(--sans);font-size:15px;color:var(--muted);margin:0 0 30px}
+.grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2.4vw,28px)}
+@media (max-width:640px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tile{width:100%;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;padding:clamp(20px,3vw,32px) 12px clamp(18px,2.5vw,26px);background:var(--sheet);border:1px solid var(--rule);border-radius:8px;cursor:pointer;color:var(--ink);font:inherit;transition:border-color .15s, transform .15s}
+.tile:hover{border-color:var(--navy);transform:translateY(-2px)}
+@media (prefers-reduced-motion:reduce){.tile{transition:none}.tile:hover{transform:none}}
+.icon{display:block;width:clamp(76px,11vw,112px);aspect-ratio:1;max-width:100%;border-radius:22%;overflow:hidden;margin-bottom:10px;box-shadow:0 1px 0 var(--rule)}
+.icon img,.icon svg,.hlogo img,.hlogo svg{display:block;width:100%;height:100%;object-fit:cover}
+.tname{font-family:var(--serif);font-size:clamp(18px,2vw,22px);font-weight:500;line-height:1.2}
+.tdesc{font-family:var(--sans);font-size:13.5px;color:var(--muted)}
+
+/* Write-up dialog */
+body:has(dialog[open]){overflow:hidden}
+dialog.writeup{width:min(1080px,calc(100% - 32px));max-height:calc(100dvh - 48px);padding:0;border:0;border-radius:10px;background:var(--sheet);color:var(--ink);overflow:auto;overscroll-behavior:contain}
+dialog.writeup::backdrop{background:rgba(10,18,28,.62)}
+dialog.writeup .exhibit{margin:0;border:0}
+.close{position:sticky;top:12px;display:block;margin:12px 12px -46px auto;z-index:2;font-family:var(--sans);font-size:14px;font-weight:600;padding:8px 14px;border-radius:6px;border:1.5px solid var(--rule);background:var(--sheet);color:var(--ink);cursor:pointer}
+.close:hover{border-color:var(--red);color:var(--red)}
+.hlogo{display:block;width:clamp(72px,9vw,104px);aspect-ratio:1;border-radius:22%;overflow:hidden;margin-top:4px}
+.hlogo:hover{outline:3px solid var(--red);outline-offset:3px}
+.exno{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--red);margin:0 0 6px}
+.ex-head{padding-right:clamp(80px,9vw,110px)}
+.aside-in{top:56px}
+.pager{display:flex;justify-content:space-between;gap:12px;padding:18px clamp(20px,4vw,48px) 26px;border-top:1px solid var(--rule)}
+.pager button{font-family:var(--sans);font-size:14.5px;font-weight:600;color:var(--navy);background:none;border:0;padding:6px 0;cursor:pointer;text-align:left}
+.pager button:last-child{text-align:right}
+.pager button:hover{color:var(--red);text-decoration:underline}
+@media (max-width:640px){
+  dialog.writeup{width:100%;max-width:100%;height:100dvh;max-height:100dvh;margin:0;border-radius:0;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+  .ex-head{grid-template-columns:1fr;padding-right:clamp(20px,4vw,48px)}
+  .ex-head h2{padding-right:60px}
+  .pager{flex-direction:column}
+  .pager button:last-child{text-align:left}
+}
+
+.tcue{margin-top:10px;font-family:var(--sans);font-size:13px;font-weight:600;color:var(--navy);padding:5px 12px;border-radius:999px;border:1px solid var(--rule)}
+.tile:hover .tcue,.tile:focus-visible .tcue{background:var(--navy);border-color:var(--navy);color:var(--on-navy)}
+.tile .icon{transition:transform .2s ease}
+.tile:hover .icon{transform:translateY(-3px) rotate(-3deg)}
+@keyframes settle{from{transform:translateY(10px) scale(.94)}to{transform:none}}
+.grid li{animation:settle .5s cubic-bezier(.2,.8,.2,1) both}
+.grid li:nth-child(2){animation-delay:.06s}.grid li:nth-child(3){animation-delay:.12s}
+.grid li:nth-child(4){animation-delay:.18s}.grid li:nth-child(5){animation-delay:.24s}.grid li:nth-child(6){animation-delay:.3s}
+dialog.writeup[open]{animation:settle .25s ease-out}
+@media (prefers-reduced-motion:reduce){.grid li,dialog.writeup[open]{animation:none}.tile .icon{transition:none}.tile:hover .icon{transform:none}}
+
+/* Hero */
+.hero{background:var(--hero);color:var(--hero-ink);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-12vw;top:-30%;width:55vw;height:160%;background:var(--hero-2);transform:rotate(14deg);pointer-events:none}
+.hero-in{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,84px);align-items:center;padding-block:clamp(40px,7vw,96px)}
+.portrait{margin:0;position:relative;max-width:440px;width:100%;justify-self:center}
+.portrait img{display:block;width:100%;height:auto;aspect-ratio:800/959;object-fit:cover;border-radius:200px 200px 10px 10px;border:6px solid var(--hero-ink);box-shadow:16px 16px 0 var(--red)}
+.tag{position:absolute;left:-14px;bottom:28px;width:86px;background:#fff;border:2px solid var(--navy-deep);border-radius:9px;text-align:center;transform:rotate(-6deg);box-shadow:0 3px 0 rgba(0,0,0,.18)}
+.tag span{display:block;font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.14em;color:#fff;background:var(--navy-deep);padding:4px 0 3px;border-radius:6px 6px 0 0}
+.tag b{display:block;font-family:var(--serif);font-weight:500;font-size:38px;line-height:1.1;padding:4px 0 6px;color:var(--navy-deep)}
+.hero .caption{color:var(--hero-accent);font-weight:600;margin:0 0 14px}
+.hero h1{color:var(--hero-ink);margin:0 0 18px;max-width:10ch;font-size:clamp(46px,8vw,104px)}
+.focus{font-size:clamp(20px,2.3vw,26px);line-height:1.4;margin:0 0 28px;max-width:30ch;font-style:italic;color:var(--hero-soft)}
+.hero .facts{grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--hero-ink);margin-bottom:30px}
+.hero .facts div{border-color:var(--hero-rule)}
+.hero .facts dt{color:var(--hero-soft)}
+.hero .facts dd{color:var(--hero-ink);overflow-wrap:anywhere}
+.sel{user-select:all}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.cta a,.cta button{font-family:var(--sans);font-size:15px;font-weight:600;padding:13px 20px;border-radius:999px;text-decoration:none;cursor:pointer;border:2px solid var(--hero-ink)}
+.cta-main{background:var(--hero-ink);color:var(--navy-deep)}
+.cta-main:hover{background:var(--hero-accent);border-color:var(--hero-accent);color:var(--navy-deep)}
+.cta-copy{background:transparent;color:var(--hero-ink)}
+.cta-copy:hover{border-color:var(--hero-accent);color:var(--hero-accent)}
+@media (max-width:820px){
+  .hero-in{grid-template-columns:1fr}
+  .portrait{max-width:300px}
+  .hero .facts{grid-template-columns:1fr}
+  .hero::after{width:90vw;right:-40vw}
+}
+/* Profile */
+.profile{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:8px clamp(32px,6vw,80px);padding:clamp(48px,7vw,96px) 0 0;scroll-margin-top:70px}
+.profile h2{grid-column:1/-1}
+.pull{margin:0;font-family:var(--serif);font-size:clamp(24px,2.8vw,32px);line-height:1.3;font-weight:400;color:var(--navy);border-left:4px solid var(--red);padding-left:22px}
+.profile-body p::first-letter{all:unset}
+@media (max-width:820px){.profile{grid-template-columns:1fr;gap:20px}}
+
+/* iPhone frame */
+.phone-fig{margin:24px 0 0;display:flex;flex-direction:column;align-items:center;gap:10px}
+.phone{position:relative;width:min(240px,100%);aspect-ratio:600/1262;padding:2.5px;border-radius:44px;
+  background:linear-gradient(135deg,#d9d6d0 0%,#8f8b85 18%,#efece6 34%,#7d7a74 52%,#cfcbc4 70%,#6f6c67 88%,#bdb9b2 100%);
+  box-shadow:0 0 0 .5px rgba(0,0,0,.35),0 24px 40px -18px rgba(10,20,35,.6),0 8px 14px -8px rgba(10,20,35,.35)}
+.phone .btns{position:absolute;inset:0;pointer-events:none}
+.phone .btns::before{content:"";position:absolute;left:-2.5px;top:16.5%;width:3px;height:4.2%;border-radius:2px 0 0 2px;background:linear-gradient(90deg,#77736d,#bdb9b2);
+  box-shadow:0 52px 0 0 #9c9892,0 52px 0 0 #9c9892}
+.phone .btns::after{content:"";position:absolute;right:-2.5px;top:26%;width:3px;height:11%;border-radius:0 2px 2px 0;background:linear-gradient(270deg,#77736d,#bdb9b2)}
+.phone::before{content:"";position:absolute;left:-2.5px;top:25.5%;width:3px;height:8%;border-radius:2px 0 0 2px;background:linear-gradient(90deg,#77736d,#bdb9b2)}
+.phone::after{content:"";position:absolute;left:-2.5px;top:35.5%;width:3px;height:8%;border-radius:2px 0 0 2px;background:linear-gradient(90deg,#77736d,#bdb9b2)}
+.phone .screen{position:relative;width:100%;height:100%;border:7px solid #050505;border-radius:41.5px;overflow:hidden;background:#F2F3F5;display:flex;flex-direction:column;box-shadow:inset 0 0 0 1px #1c1c1e}
+.phone .screen::before{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;border-radius:inherit;background:linear-gradient(115deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,.05) 28%,rgba(255,255,255,0) 42%)}
+.phone .screen::after{content:"";position:absolute;bottom:5px;left:50%;transform:translateX(-50%);width:36%;height:4px;border-radius:999px;background:rgba(17,17,17,.85);z-index:2}
+.phone .status{flex:none;height:30px;display:flex;align-items:center;justify-content:space-between;padding:2px 12px 0 18px;position:relative;font-family:-apple-system,"SF Pro Text","Public Sans",system-ui,sans-serif;font-size:10.5px;font-weight:600;color:#111;letter-spacing:-.01em}
+.phone .island{position:absolute;top:7px;left:50%;transform:translateX(-50%);width:30%;height:17px;border-radius:999px;background:#000;box-shadow:inset 0 0 0 1px #111}
+.phone .island::after{content:"";position:absolute;right:13%;top:50%;transform:translateY(-50%);width:6px;height:6px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#2b3a55,#0a0d14 70%)}
+.phone .ico{display:flex}
+.phone .screen img{display:block;width:100%;flex:1;min-height:0;object-fit:cover;object-position:top}
+.phone .screen img[hidden]{display:none}
+.phone-fig figcaption{font-family:var(--sans);font-size:12.5px;color:var(--muted);text-align:center}
+@media (max-width:960px){.phone{width:min(260px,72vw)}}
+
+.screens-tabs{display:inline-flex;gap:4px;padding:4px;border-radius:999px;background:var(--sheet);border:1px solid var(--rule);margin-bottom:6px}
+.screens-tabs button{font-family:var(--sans);font-size:13.5px;font-weight:600;padding:6px 16px;border-radius:999px;border:0;background:transparent;color:var(--muted);cursor:pointer}
+.screens-tabs button[aria-pressed="true"]{background:var(--navy);color:var(--on-navy)}
+.phone .screen img{animation:fadein .25s ease}
+@keyframes fadein{from{opacity:.4}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.phone .screen img{animation:none}}
+
+/* iPad frame */
+.ipad-fig{margin:22px 0 4px;display:flex;flex-direction:column;align-items:center;gap:10px;max-width:640px}
+.ipad{position:relative;width:100%;aspect-ratio:2732/2048;padding:clamp(10px,1.8vw,16px);border-radius:clamp(18px,3vw,30px);background:linear-gradient(145deg,#3a3d42,#17181b 45%,#2b2d31);box-shadow:0 0 0 1.5px #55585e inset,0 22px 40px -18px rgba(10,20,35,.55)}
+.ipad .screen{width:100%;height:100%;border-radius:clamp(8px,1.4vw,14px);overflow:hidden;background:#000}
+.ipad .screen img{display:block;width:100%;height:100%;object-fit:cover;animation:fadein .3s ease}
+.ipad .screen img[hidden]{display:none}
+.ipad .cam{position:absolute;top:50%;left:clamp(4px,.8vw,7px);transform:translateY(-50%);width:5px;height:5px;border-radius:50%;background:#0a0a0b;box-shadow:0 0 0 1px #3d4046}
+.ipad::after{content:"";position:absolute;top:-3px;right:14%;width:9%;height:3px;border-radius:2px 2px 0 0;background:#2b2d31}
+.ipad-fig figcaption{font-family:var(--sans);font-size:12.5px;color:var(--muted);text-align:center}
+
+/* Device showcase */
+.showcase{margin:0 0 10px;padding:22px 16px 18px;display:flex;flex-direction:column;align-items:center;gap:14px;background:var(--rail);border:1px solid var(--rule-soft);border-radius:10px}
+.stage{width:100%;min-height:300px;display:flex;align-items:center;justify-content:center}
+.shot{width:100%;display:flex;justify-content:center;animation:fadein .3s ease}
+.shot[hidden]{display:none}
+.showcase .phone{width:min(250px,70vw)}
+.showcase .ipad{width:min(600px,100%)}
+.showcase figcaption{font-family:var(--sans);font-size:12.5px;color:var(--muted);text-align:center}
+.screens-tabs{margin-bottom:0}
+@media (prefers-reduced-motion:reduce){.shot{animation:none}}
+
+.devices{width:100%;display:grid;grid-template-columns:minmax(150px,0.42fr) minmax(0,1fr);gap:clamp(18px,3vw,32px);align-items:start}
+.dev{display:flex;flex-direction:column;align-items:center;gap:12px;min-width:0}
+.devices .phone{width:100%;max-width:230px}
+.devices .ipad{width:100%}
+.screens-tabs.static{padding:6px 16px;font-family:var(--sans);font-size:13.5px;font-weight:600;color:var(--navy);background:transparent;border:1px dashed var(--rule)}
+.devcap{margin:0;font-family:var(--sans);font-size:12.5px;color:var(--muted);text-align:center}
+@media (max-width:640px){.devices{grid-template-columns:1fr}.devices .phone{max-width:240px}}
+
+/* ===== LinkedIn-style shell ===== */
+:root{--page:#EEF1F4;--card:#FFFFFF;--line:#DCE1E7;--hover:#F3F5F8}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--page:#0B1117;--card:#161E28;--line:#2A3542;--hover:#1C2633}}
+:root[data-theme="dark"]{--page:#0B1117;--card:#161E28;--line:#2A3542;--hover:#1C2633}
+body{background:var(--page);font-family:var(--sans);font-size:15.5px;line-height:1.5}
+.topnav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--card);border-bottom:1px solid var(--line)}
+body::before{background:var(--card)}
+.tn-in{max-width:1128px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;height:56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.mark{display:grid;place-items:center;width:36px;height:36px;border-radius:6px;background:var(--navy);color:var(--on-navy);font-family:var(--serif);font-weight:600;font-size:17px;text-decoration:none;letter-spacing:.02em}
+.topnav nav{display:flex;gap:4px}
+.topnav nav a{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:64px;padding:4px 6px;color:var(--muted);text-decoration:none;font-size:12px;border-bottom:2px solid transparent}
+.topnav nav a:hover{color:var(--ink);border-bottom-color:var(--ink)}
+.topnav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+@media (max-width:480px){.topnav nav a{min-width:52px}.topnav nav a span{font-size:11px}}
+.layout{max-width:1128px;margin:24px auto 0;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:24px;align-items:start;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+@media (max-width:900px){.layout{grid-template-columns:1fr}}
+.maincol,.sidecol{display:flex;flex-direction:column;gap:12px;min-width:0}
+.sidecol{position:sticky;top:80px}
+#launch{scroll-margin-top:72px}
+@media (max-width:900px){.sidecol{position:static}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px 24px;scroll-margin-top:72px}
+.card h2{font-family:var(--sans);font-size:20px;font-weight:600;margin:0 0 4px;color:var(--ink)}
+.card .sub{margin:0 0 16px;color:var(--muted);font-size:14px}
+/* profile card */
+.profile-card{padding:0;overflow:hidden}
+.cover{height:clamp(120px,22vw,200px);background:
+  radial-gradient(120% 140% at 85% 10%,#1d5a93 0%,transparent 55%),
+  linear-gradient(120deg,#0A2E52 0%,#0C3B66 55%,#123F6E 100%);position:relative}
+.cover::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.05) 0 2px,transparent 2px 22px)}
+.cover::after{content:"";position:absolute;left:0;right:0;bottom:0;height:6px;background:linear-gradient(90deg,var(--red) 0 33.3%,#F2C14E 33.3% 66.6%,#5E8FC4 66.6%)}
+.cover-text{position:absolute;right:20px;top:16px;font-size:12px;color:rgba(255,255,255,.62);font-weight:500;max-width:70%;text-align:right}
+.pc-body{position:relative;padding:0 24px 22px}
+.avatar{width:clamp(120px,18vw,156px);height:clamp(120px,18vw,156px);border-radius:50%;object-fit:cover;object-position:50% 22%;border:5px solid var(--card);margin-top:calc(clamp(120px,18vw,156px) / -2);display:block;background:var(--card)}
+.pc-top{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:12px}
+.pc-top h1{font-family:var(--serif);font-weight:500;font-size:clamp(28px,3.6vw,36px);line-height:1.15;margin:0 0 4px;max-width:none;letter-spacing:-.01em;color:var(--ink)}
+.headline{margin:0 0 6px;font-size:17px;color:var(--ink)}
+.meta{margin:0;color:var(--muted);font-size:14px}
+.school{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;max-width:230px;color:var(--ink)}
+.school-ic{flex:none;display:grid;place-items:center;width:36px;height:36px;border-radius:6px;background:var(--hover);border:1px solid var(--line)}
+.school-ic svg{width:20px;height:20px;fill:none;stroke:var(--navy);stroke-width:1.8;stroke-linejoin:round}
+.pc-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.pc-open{margin-top:16px;padding:12px 14px;border-radius:8px;background:var(--hover);display:flex;flex-direction:column;font-size:14px;max-width:420px}
+.pc-open b{color:var(--ink)}.pc-open span{color:var(--muted)}
+.pill{display:inline-flex;align-items:center;justify-content:center;font-family:var(--sans);font-size:15px;font-weight:600;padding:7px 18px;border-radius:999px;border:1.5px solid var(--navy);color:var(--navy);background:transparent;text-decoration:none;cursor:pointer}
+.pill:hover{background:var(--hover);color:var(--navy)}
+.pill.solid{background:var(--navy);color:var(--on-navy)}
+.pill.solid:hover{background:var(--red);border-color:var(--red);color:var(--on-navy)}
+.linkish{background:none;border:0;padding:0;font:inherit;color:var(--navy);font-weight:600;cursor:pointer;text-align:left}
+.linkish:hover{text-decoration:underline;color:var(--red)}
+/* about */
+.about p{margin:0;font-size:15.5px;color:var(--ink);max-width:70ch}
+.clamp-3{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.more{background:none;border:0;padding:4px 0 0;font:inherit;font-weight:600;color:var(--muted);cursor:pointer;display:block;margin-left:auto}
+.more:hover{color:var(--navy);text-decoration:underline}
+/* featured */
+.feat{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:600px){.feat{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ft{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;padding:18px 10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;cursor:pointer;transition:border-color .15s,background .15s}
+.ft:hover{border-color:var(--navy);background:var(--hover)}
+.ficon{width:72px;height:72px;border-radius:22%;overflow:hidden;margin-bottom:8px;transition:transform .2s}
+.ft:hover .ficon{transform:translateY(-2px) rotate(-3deg)}
+.ficon img,.ficon svg,.pjicon img,.pjicon svg,.sicon img,.sicon svg{display:block;width:100%;height:100%;object-fit:cover}
+.fname{font-weight:600;font-size:15px}
+.fdesc{font-size:13px;color:var(--muted)}
+.fcue{margin-top:8px;font-size:12.5px;font-weight:600;color:var(--navy)}
+@keyframes settle{from{transform:translateY(8px) scale(.96)}to{transform:none}}
+.feat li{animation:settle .45s cubic-bezier(.2,.8,.2,1) both}
+.feat li:nth-child(2){animation-delay:.05s}.feat li:nth-child(3){animation-delay:.1s}.feat li:nth-child(4){animation-delay:.15s}.feat li:nth-child(5){animation-delay:.2s}.feat li:nth-child(6){animation-delay:.25s}
+/* projects */
+.projects{list-style:none;margin:8px 0 0;padding:0}
+.pj{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;padding:16px 0;border-top:1px solid var(--line)}
+.pj:first-child{border-top:0;padding-top:4px}
+.pjicon{width:52px;height:52px;border-radius:12px;overflow:hidden}
+.pj h3{margin:0;font-size:16px}
+.pj h3 .linkish{color:var(--ink)}
+.pjmeta{margin:2px 0 8px;font-size:13.5px;color:var(--muted)}
+.pjsum{margin:0;font-size:14.5px;color:var(--ink);max-width:68ch}
+.clamp{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pjact{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.pjact .pill{font-size:13.5px;padding:5px 14px}
+/* skills */
+.skills{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chip{display:flex;flex-direction:column;align-items:flex-start;gap:0;text-align:left;padding:8px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.chip small{font-weight:500;font-size:12px;color:var(--muted)}
+button.chip:hover{border-color:var(--navy);background:var(--hover)}
+button.chip:hover small{color:var(--navy)}
+.chip.plain{cursor:default;background:var(--hover)}
+/* side */
+.side{padding:18px 18px}
+.side h2{font-size:16px;margin-bottom:10px}
+.focusline{margin:0;font-family:var(--serif);font-size:19px;font-style:italic;color:var(--navy);line-height:1.35}
+.slist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px}
+.slist a{display:flex;align-items:center;gap:12px;padding:8px;border-radius:8px;text-decoration:none;color:var(--ink)}
+.slist a:hover{background:var(--hover)}
+.slist b{display:block;font-size:14px;font-weight:600}
+.slist small{display:block;font-size:12.5px;color:var(--muted)}
+.sicon{flex:none;width:36px;height:36px;border-radius:9px;overflow:hidden}
+.mail{margin:0;font-size:14.5px;color:var(--ink);overflow-wrap:anywhere}
+.foot{max-width:1128px;margin:28px auto 48px;font-size:13px;color:var(--muted);text-align:center;padding-left:16px;padding-right:16px}
+@media (prefers-reduced-motion:reduce){.feat li{animation:none}.ft:hover .ficon{transform:none}}
+
+/* skills tabs */
+.sktabs{display:flex;flex-wrap:wrap;gap:8px;padding:2px 2px 10px;margin:0 -2px 6px}
+@media (max-width:640px){.sktabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin}}
+.sktabs button{flex:none;display:flex;align-items:center;gap:8px;padding:9px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:14px;font-weight:600;cursor:pointer;white-space:nowrap}
+.sktabs button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sktabs button small{font-size:12px;font-weight:600;color:var(--muted);background:var(--hover);border-radius:999px;padding:1px 7px}
+.sktabs button:hover{border-color:var(--navy)}
+.sktabs button[aria-selected="true"]{background:var(--navy);border-color:var(--navy);color:var(--on-navy)}
+.sktabs button[aria-selected="true"] small{background:rgba(255,255,255,.18);color:var(--on-navy)}
+.skpanel h3{margin:6px 0 12px;font-family:var(--serif);font-size:24px;font-weight:500;color:var(--ink)}
+.skpanel[hidden]{display:none}
+.evlist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:640px){.evlist{grid-template-columns:1fr}}
+.ev{display:flex;flex-direction:column;gap:10px;padding:16px;border:1px solid var(--line);border-radius:10px;background:var(--card);animation:settle .35s ease both}
+.ev:nth-child(2){animation-delay:.04s}.ev:nth-child(3){animation-delay:.08s}.ev:nth-child(4){animation-delay:.12s}
+.ev-tool{display:flex;align-items:center;gap:10px;background:none;border:0;padding:0;font:inherit;cursor:pointer;color:var(--ink);text-align:left}
+.evicon{flex:none;width:32px;height:32px;border-radius:8px;overflow:hidden}
+.evicon img,.evicon svg{display:block;width:100%;height:100%;object-fit:cover}
+.evname{font-weight:600;font-size:14px}
+.ev-tool:hover .evname{color:var(--navy);text-decoration:underline}
+.ev blockquote{margin:0;flex:1;font-family:var(--serif);font-size:16.5px;line-height:1.45;color:var(--ink);border-left:3px solid var(--red);padding-left:12px}
+.ev blockquote::before{content:"\201C"}.ev blockquote::after{content:"\201D"}
+.evlink{font-size:13.5px;align-self:flex-start}
+.core{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:18px;padding-top:14px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+.core ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.core li{padding:4px 12px;border-radius:999px;background:var(--hover);color:var(--ink);font-weight:600;font-size:13.5px}
+@media (prefers-reduced-motion:reduce){.ev{animation:none}}
+
+.sklist{list-style:none;margin:8px 0 0;padding:0}
+.skrow{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;padding:18px 0;border-top:1px solid var(--line)}
+.skrow:first-child{border-top:0;padding-top:4px}
+.skicon{width:52px;height:52px;border-radius:12px;background:var(--navy);display:grid;place-items:center}
+.skicon svg{width:26px;height:26px;fill:none;stroke:var(--on-navy);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.skbody h3{margin:2px 0 4px;font-size:16.5px;font-weight:600;color:var(--ink)}
+.skmeta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 10px;font-size:13.5px;color:var(--muted)}
+.mlogos{display:flex}
+.mlogo{width:22px;height:22px;border-radius:6px;overflow:hidden;border:2px solid var(--card);margin-left:-6px;background:var(--card)}
+.mlogo:first-child{margin-left:0}
+.mlogo img,.mlogo svg{display:block;width:100%;height:100%;object-fit:cover}
+.quotes{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.quotes li[hidden]{display:none}
+.quotes li{animation:settle .3s ease both}
+.qtool{font-size:13px}
+.quotes blockquote{margin:3px 0 0;font-family:var(--serif);font-size:16.5px;line-height:1.45;color:var(--ink);border-left:3px solid var(--red);padding-left:12px;max-width:66ch}
+.quotes blockquote::before{content:"\201C"}.quotes blockquote::after{content:"\201D"}
+.showmore{margin-top:10px;background:none;border:1px solid var(--line);border-radius:999px;padding:5px 14px;font:inherit;font-size:13.5px;font-weight:600;color:var(--navy);cursor:pointer}
+.showmore:hover{background:var(--hover);border-color:var(--navy)}
+
+figure.shot{display:block;animation:none}
+.orgs{display:flex;flex-direction:column;gap:12px}
+.school small{display:block;font-weight:500;font-size:13px;color:var(--muted)}
+.dev-solo{width:100%;max-width:600px;margin:0 auto}
+/* consistent device sizes */
+.devices .phone,.showcase .phone{width:200px;max-width:100%}
+.showcase .ipad{width:400px;max-width:100%}
+.devices{grid-template-columns:200px 400px;justify-content:center;gap:24px}
+@media (max-width:700px){.devices{grid-template-columns:minmax(0,1fr)}.showcase .dev{width:100%;min-width:0}.showcase .ipad{width:100%}}
+.dev-solo{max-width:none}
+.laptop{max-width:600px}
+.showcase .screens-tabs{flex-wrap:wrap;justify-content:center;max-width:100%;border-radius:20px}
+.showcase .screens-tabs button{padding:6px 12px;white-space:nowrap}
+.feat-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.fcol h3{margin:0 0 10px;font-size:13.5px;font-weight:600;color:var(--muted);padding-bottom:8px;border-bottom:2px solid var(--navy)}
+.fcol .feat{grid-template-columns:1fr;gap:12px}
+@media (max-width:700px){.feat-cols{grid-template-columns:1fr;gap:20px}.fcol .feat{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* Laptop frame */
+.dev-laptop{width:100%}
+.laptop{width:100%;max-width:640px;display:flex;flex-direction:column;align-items:center}
+.lid{position:relative;width:92%;aspect-ratio:16/10.6;padding:2.2% 2.2% 2.6%;border-radius:14px 14px 4px 4px;background:#0c0c0e;box-shadow:0 0 0 1.5px #b9bcc2,0 0 0 2.5px #8d9096,0 18px 30px -18px rgba(10,20,35,.5)}
+.lcam{position:absolute;top:.8%;left:50%;transform:translateX(-50%);width:6px;height:6px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#2b3a55,#0a0d14 70%)}
+.lid .screen{width:100%;height:100%;border-radius:3px;overflow:hidden;background:#fff}
+.lid .screen img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;animation:fadein .3s ease}
+.lid .screen img[hidden]{display:none}
+.base{position:relative;width:100%;height:clamp(10px,1.8vw,14px);border-radius:0 0 14px 14px / 0 0 10px 10px;background:linear-gradient(180deg,#e3e5e9 0%,#c4c7cd 55%,#9a9ea5 100%);box-shadow:0 10px 18px -10px rgba(10,20,35,.55)}
+.base span{position:absolute;top:0;left:50%;transform:translateX(-50%);width:16%;height:45%;border-radius:0 0 8px 8px;background:linear-gradient(180deg,#b3b6bc,#d5d8dc)}
+
+/* ===== write-up pop-ups: LinkedIn-style pass ===== */
+dialog.writeup{border-radius:12px;background:var(--card);font-family:var(--sans)}
+dialog.writeup .exhibit{background:var(--card)}
+dialog.writeup .ex-head{border-bottom:1px solid var(--line);align-items:center}
+dialog.writeup .hlogo{border-radius:22%;box-shadow:0 0 0 1px var(--line)}
+dialog.writeup .exno{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--muted);margin:0 0 4px}
+dialog.writeup .ex-head h2{font-family:var(--sans);font-weight:600;font-size:clamp(22px,2.6vw,28px);line-height:1.2;letter-spacing:-.01em;margin:0 0 10px;color:var(--ink)}
+dialog.writeup .ex-head .lede{font-family:var(--sans);font-size:16px;line-height:1.55;color:var(--ink)}
+dialog.writeup .ex-head .lede .num{font-family:var(--sans);font-size:12px;font-weight:600;color:var(--navy);background:var(--hover);border:1px solid var(--line);border-radius:999px;padding:2px 9px;margin-right:8px;vertical-align:1px}
+dialog.writeup .ex-body aside{background:var(--hover);border-color:var(--line)}
+dialog.writeup .aside-in h3{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--muted)}
+dialog.writeup .btn{border-radius:12px;font-size:15px;padding:10px 16px;text-align:left;border-width:1.5px}
+dialog.writeup .btn small{font-size:12px}
+dialog.writeup .note{font-size:13px}
+dialog.writeup .sections section{border-bottom:1px solid var(--line);grid-template-columns:44px minmax(0,1fr)}
+dialog.writeup .sections .num{font-family:var(--sans);font-size:12px;font-weight:600;color:var(--navy);background:var(--hover);border:1px solid var(--line);border-radius:999px;height:24px;min-width:34px;display:inline-grid;place-items:center;padding:0 6px;margin-top:2px;justify-self:start}
+dialog.writeup .sections h3{font-family:var(--sans);font-size:17px;font-weight:600;margin:2px 0 8px;color:var(--ink)}
+dialog.writeup .sections p{font-family:var(--sans);font-size:15.5px;line-height:1.6;color:var(--ink)}
+dialog.writeup .showcase{background:var(--hover);border-color:var(--line);border-radius:12px}
+dialog.writeup .close{border-radius:999px;border:1.5px solid var(--line);background:var(--card);font-weight:600}
+dialog.writeup .close:hover{border-color:var(--navy);color:var(--navy)}
+dialog.writeup .pager{border-top:1px solid var(--line)}
+dialog.writeup .pager button{font-family:var(--sans);font-weight:600;color:var(--navy);border:1.5px solid var(--line);border-radius:999px;padding:7px 16px}
+dialog.writeup .pager button:hover{border-color:var(--navy);text-decoration:none;color:var(--navy);background:var(--hover)}
+@media (max-width:600px){dialog.writeup .sections section{grid-template-columns:1fr}dialog.writeup .sections .num{margin-bottom:6px}}
+
+/* profile card, refined after her LinkedIn */
+.cover{height:clamp(130px,24vw,210px);background:linear-gradient(90deg,#9FB0BC 0%,#A7B7C2 60%,#C3D0D8 60%,#C3D0D8 100%);overflow:hidden}
+.cover::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 18% 50%,#8EA1AF 0 46%,transparent 46.2%),radial-gradient(circle at 60% 50%,rgba(255,255,255,.28) 0 30%,transparent 30.2%);opacity:1}
+.cover::after{height:5px}
+.cover-text{color:rgba(16,32,48,.55)}
+.avatar{width:clamp(130px,20vw,172px);height:clamp(130px,20vw,172px);margin-top:calc(clamp(130px,20vw,172px) / -1.6);border-width:5px;box-shadow:0 1px 3px rgba(0,0,0,.15)}
+.pc-top h1{font-family:var(--sans);font-weight:600;font-size:clamp(24px,3vw,30px);letter-spacing:-.01em}
+.pron{font-size:15px;font-weight:400;color:var(--muted);letter-spacing:0;white-space:nowrap}
+.headline{font-size:17px}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .cover{background:linear-gradient(90deg,#2B3B48 0%,#31424F 60%,#3B4D5B 60%)} :root:not([data-theme="light"]) .cover::before{background:radial-gradient(circle at 18% 50%,#24333F 0 46%,transparent 46.2%)}}
+:root[data-theme="dark"] .cover{background:linear-gradient(90deg,#2B3B48 0%,#31424F 60%,#3B4D5B 60%)}
+:root[data-theme="dark"] .cover::before{background:radial-gradient(circle at 18% 50%,#24333F 0 46%,transparent 46.2%)}
+
+/* cover v4: clean navy gradient */
+.cover,:root[data-theme="dark"] .cover{background:linear-gradient(120deg,#0A2E52 0%,#0C3B66 50%,#1C5A96 100%)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .cover{background:linear-gradient(120deg,#0A2E52 0%,#0C3B66 50%,#1C5A96 100%)}}
+.cover::before,:root[data-theme="dark"] .cover::before{display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .cover::before{display:none}}
+.cover-text{color:rgba(255,255,255,.85);font-family:var(--serif);font-size:clamp(18px,2.4vw,24px);font-weight:400;font-style:italic;top:auto;bottom:22px;right:24px}
+
+.school-ic.seal{background:#fff;padding:0;overflow:hidden;border-radius:50%}
+.school-ic.seal img{display:block;width:100%;height:100%;object-fit:contain}
+.school-ic.firm{padding:0;overflow:hidden;border:0}
+.school-ic.firm img{display:block;width:100%;height:100%;object-fit:cover}
+#launch .slist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#launch .slist a{border:1px solid var(--line);border-radius:10px;padding:10px}
+#launch .slist a:hover{border-color:var(--navy)}
+@media (max-width:700px){#launch .slist{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:420px){#launch .slist{grid-template-columns:1fr}}
+.focusrow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:4px 0 14px;font-size:15px;font-weight:600;color:var(--navy)}
+.focusrow span{font-size:12px;font-weight:600;color:var(--muted);background:var(--hover);border:1px solid var(--line);border-radius:999px;padding:2px 10px}
+.layout{grid-template-columns:minmax(0,860px);justify-content:center}
+.tn-in{max-width:892px}
+.foot{max-width:860px}
+/* FAQ */
+@media (max-width:420px){.ha-tabs button{padding:6px 10px;font-size:13px}}
+.home-add{border:1px solid var(--line);border-radius:12px;padding:18px 20px;background:var(--hover);margin-bottom:18px}
+.home-add h3{margin:0 0 4px;font-size:17px;font-weight:600;color:var(--ink)}
+.ha-lead{margin:0 0 14px;font-size:14.5px;color:var(--muted);max-width:62ch}
+.ha-apps{list-style:none;margin:0 0 16px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.ha-apps a{display:flex;align-items:center;gap:8px;padding:6px 12px 6px 6px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font-size:14px;font-weight:600}
+.ha-apps a:hover{border-color:var(--navy);color:var(--navy)}
+.ha-apps .sicon{width:26px;height:26px;border-radius:7px}
+.ha-tabs{display:inline-flex;flex-wrap:wrap;gap:4px;padding:4px;border-radius:999px;background:var(--card);border:1px solid var(--line);margin-bottom:12px}
+.ha-tabs{flex-wrap:nowrap;max-width:100%}
+.ha-tabs button{white-space:nowrap;font:inherit;font-size:13.5px;font-weight:600;padding:6px 14px;border-radius:999px;border:0;background:transparent;color:var(--muted);cursor:pointer}
+.ha-tabs button[aria-selected="true"]{background:var(--navy);color:var(--on-navy)}
+.ha-steps{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:6px;font-size:15px;color:var(--ink)}
+.ha-steps[hidden]{display:none}
+.faqs{display:flex;flex-direction:column}
+.faqs details{border-top:1px solid var(--line)}
+.faqs details:last-child{border-bottom:1px solid var(--line)}
+.faqs summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 2px;font-size:15.5px;font-weight:600;color:var(--ink)}
+.faqs summary::-webkit-details-marker{display:none}
+.faqs summary::after{content:"+";font-size:20px;font-weight:400;color:var(--navy);flex:none;transition:transform .2s}
+.faqs details[open] summary::after{transform:rotate(45deg)}
+.faqs summary:hover{color:var(--navy)}
+.faqs details p{margin:0 0 16px;padding:0 2px;font-size:15px;line-height:1.6;color:var(--ink);max-width:68ch}
+@media (prefers-reduced-motion:reduce){.faqs summary::after{transition:none}}
+
+/* density pass: LinkedIn-like scale */
+body{font-size:14.5px}
+.layout{grid-template-columns:minmax(0,920px);margin-top:20px}
+.tn-in{max-width:952px;height:52px}
+.foot{max-width:920px}
+.card{padding:20px 22px}
+.card.profile-card{padding:0}
+.card h2{font-size:19px}
+.cover{height:clamp(110px,16vw,170px)}
+.avatar{width:clamp(110px,13vw,144px);height:clamp(110px,13vw,144px);margin-top:calc(clamp(110px,13vw,144px) / -1.7)}
+.pc-body{padding:0 22px 20px}
+.pc-top h1{font-size:clamp(22px,2.4vw,26px)}
+.headline{font-size:15.5px}
+.meta{font-size:13.5px}
+.cover-text{font-size:clamp(16px,1.8vw,20px);bottom:16px}
+.pill{font-size:14px;padding:6px 16px}
+.about p{font-size:14.5px}
+.ficon{width:60px;height:60px}
+.ft{padding:14px 10px 12px}
+.fname{font-size:14px}
+.quotes blockquote,.ev blockquote{font-size:15px}
+.skicon{width:44px;height:44px}.skrow{grid-template-columns:44px minmax(0,1fr)}
+.faqs summary{font-size:14.5px}.faqs details p{font-size:14.5px}
+.topnav svg{width:20px;height:20px}
+
+/* profile photo viewer */
+.avatar-btn{display:block;padding:0;border:0;background:none;border-radius:50%;cursor:zoom-in;margin-top:calc(clamp(110px,13vw,144px) / -1.7);width:max-content}
+.avatar-btn .avatar{margin-top:0;transition:transform .2s}
+.avatar-btn:hover .avatar{transform:scale(1.03)}
+.avatar-btn:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+dialog.photo-view{padding:0;border:0;border-radius:12px;background:#111;color:#fff;width:min(520px,calc(100% - 32px));max-height:calc(100dvh - 48px);overflow:hidden}
+dialog.photo-view::backdrop{background:rgba(0,0,0,.85)}
+dialog.photo-view[open]{animation:fadein .2s ease}
+.pv-head{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;font-family:var(--sans);font-size:15px;font-weight:600}
+.pv-close{background:none;border:0;color:#fff;font-size:28px;line-height:1;cursor:pointer;padding:0 4px;border-radius:6px}
+.pv-close:hover{background:rgba(255,255,255,.12)}
+dialog.photo-view img{display:block;width:100%;height:auto;max-height:calc(100dvh - 110px);object-fit:contain;background:#000}
+@media (prefers-reduced-motion:reduce){.avatar-btn .avatar{transition:none}.avatar-btn:hover .avatar{transform:none}dialog.photo-view[open]{animation:none}}
+
+.skdesc{margin:3px 0 0;font-family:var(--sans);font-size:15px;line-height:1.55;color:var(--ink);border-left:3px solid var(--red);padding-left:12px;max-width:none}
+.qtools{font-size:13px;color:var(--muted)}
+.about p+p{margin-top:12px}
+.disclaimer{margin:16px 0 0;padding:12px 14px;border-radius:8px;background:var(--hover);border:1px solid var(--line);font-size:13.5px;line-height:1.55;color:var(--muted)}
+.disclaimer b{color:var(--ink)}
+/* cover sheen */
+.cover::before,:root[data-theme="dark"] .cover::before{display:block;content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    linear-gradient(180deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,.04) 38%,rgba(255,255,255,0) 55%),
+    linear-gradient(115deg,rgba(255,255,255,0) 58%,rgba(255,255,255,.07) 64%,rgba(255,255,255,0) 72%),
+    linear-gradient(115deg,rgba(255,255,255,0) 30%,rgba(255,255,255,.10) 42%,rgba(255,255,255,.22) 48%,rgba(255,255,255,.08) 54%,rgba(255,255,255,0) 66%);
+  background-size:100% 100%,100% 100%,250% 100%;background-repeat:no-repeat;background-position:0 0,0 0,120% 0;
+  animation:sheen 2.4s cubic-bezier(.3,.1,.2,1) .4s 1 both;-webkit-mask-image:none;mask-image:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .cover::before{display:block}}
+.profile-card:hover .cover::before{animation:sheen 1.6s cubic-bezier(.3,.1,.2,1) 1 both}
+@keyframes sheen{from{background-position:0 0,0 0,120% 0}to{background-position:0 0,0 0,-20% 0}}
+@media (prefers-reduced-motion:reduce){.cover::before,.profile-card:hover .cover::before{animation:none;background-position:0 0,0 0,-20% 0}}
+.cover-text{z-index:1}
+</style>
+</head>
+<body>
+<header class="topnav">
+  <div class="tn-in">
+    <a class="mark" href="#top" aria-label="Back to top">TS</a>
+    <nav aria-label="Sections">
+      <a href="#about"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><span>About</span></a>
+      <a href="#tools"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Projects</span></a>
+      <a href="#skills"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/></svg><span>Skills</span></a>
+      <a href="#launch"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5"/><path d="M16 7l5 5-5 5"/><path d="M14 4l-4 16"/></svg><span>Tools</span></a>
+      <a href="#faq"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .8-1 1.5v.4"/><path d="M12 17h.01"/></svg><span>FAQ</span></a>
+    </nav>
+  </div>
+</header>
+
+<main id="top" class="layout">
+  <div class="maincol">
+    <section class="card profile-card" aria-labelledby="name-h">
+      <div class="cover" aria-hidden="true">
+        <span class="cover-text">AI Portfolio</span>
+      </div>
+      <div class="pc-body">
+        <button type="button" class="avatar-btn" id="avatar-open" aria-haspopup="dialog" aria-label="View profile photo"><img class="avatar" src="images/headshot.jpg" alt="Tigidankay Saccoh" width="800" height="959"></button>
+        <div class="pc-top">
+          <div>
+            <h1 id="name-h">Tigidankay &ldquo;TK&rdquo; Saccoh <span class="pron">She/Her</span></h1>
+            <p class="headline">J.D. Candidate · Antitrust &amp; Competition</p>
+            <p class="meta">Washington, District of Columbia · Graduation: May 2027</p>
+            <p class="meta"><span class="sel">TKSaccoh1@gmail.com</span> · <button type="button" class="linkish" id="copy-email">Copy Email</button></p>
+          </div>
+          <div class="orgs">
+            <div class="school"><span class="school-ic seal" aria-hidden="true"><img src="images/howard-law.png" alt="" width="160" height="160"></span><span>Howard University School of Law</span></div>
+            <div class="school"><span class="school-ic firm" aria-hidden="true"><img src="images/kirkland.png" alt="" width="160" height="160"></span><span>Incoming Antitrust Associate<small>Kirkland &amp; Ellis</small></span></div>
+          </div>
+        </div>
+        <div class="pc-actions">
+          <a class="pill solid" href="#about">About Me</a>
+          <a class="pill" href="#tools">See My Projects</a>
+          <a class="pill" href="#faq">FAQ</a>
+        </div>
+        <div class="pc-open">
+          <b>Portfolio at a Glance</b>
+          <span>6 original tools, 5 apps</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="about" aria-labelledby="about-h">
+      <h2 id="about-h">About</h2>
+      <p class="sub">How I work with AI.</p>
+      <div class="about clamp-3" id="about-text"><p>Welcome to my AI Portfolio! My name is TK Saccoh, and I use AI to streamline my workflow so that I can focus on the work that requires judgment: legal analysis, precision, and creative problem-solving. Before starting at Howard University School of Law, I briefly studied engineering at Columbia University and gained coding experience. Years later, Claude Code has allowed me to build on that foundation while focusing on design and user experience. In my Fall 2026 AI &amp; Legal Reasoning course, I built three required tools and then three additional tools to make my everyday life more efficient. Along the way, I learned to identify inefficiencies and design solutions around them. I look forward to bringing that instinct to practice, building tools that increase productivity without sacrificing accuracy.</p><p>My tools range from professional to personal. CHARGE Philly addresses harms that standard merger review overlooks by making hospital merger analysis accessible to the communities it affects. The Competition Tower keeps antitrust practitioners current through a sourced daily briefing. Eat In curbs food waste and delivery spending by tracking groceries and their freshness, then suggesting meals users can cook with what they already have. Focus Tube replaces a cluttered set of browser tabs with one study environment that syncs a Pomodoro timer with YouTube and Spotify. Semesterly brings classes, deadlines, and habits into one flexible planner. Curl Care simplifies a hair-care routine into a measurable checklist that responds to the weather.</p><p>Each project began with a real problem, and I have spent countless hours testing and refining each tool. I will continue to improve these tools as I receive more user feedback. I hope you enjoy exploring them as much as I enjoyed building them, and that you can envision how these features and skills could improve your systems.</p></div>
+      <button type="button" class="more" data-more="about-text" aria-expanded="false">…see more</button>
+    </section>
+
+    <section class="card" id="tools" aria-labelledby="tools-h">
+      <h2 id="tools-h">Projects</h2>
+      <p class="sub">I have built 6 original tools. Select one to read how I built it.</p>
+      <div class="feat-cols"><div class="fcol"><h3>Professional</h3><ul class="feat"><li><button class="ft" type="button" data-open="ex2"><span class="ficon"><img src="images/logos/charge.png" alt="CHARGE Philly logo"></span><span class="fname">CHARGE Philly</span><span class="fdesc">Hospital Mergers Tool</span><span class="fcue">Read the Write-Up</span></button></li><li><button class="ft" type="button" data-open="ex1"><span class="ficon"><svg viewBox="0 0 120 120" role="img" aria-label="The Competition Tower logo"><rect width="120" height="120" fill="#0C3B66"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"><path d="M38 100V34l22-14 22 14v66z"/><path d="M38 50h44M38 66h44M38 82h44"/></g><rect x="53" y="88" width="14" height="12" fill="#fff"/><path d="M60 20V10" stroke="#fff" stroke-width="4"/><path d="M60 10l12 4-12 4z" fill="#E9A93A"/><path d="M24 100h72" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg></span><span class="fname">The Competition Tower</span><span class="fdesc">Daily Antitrust Briefing</span><span class="fcue">Read the Write-Up</span></button></li></ul></div><div class="fcol"><h3>Lifestyle &amp; Productivity</h3><ul class="feat"><li><button class="ft" type="button" data-open="ex3"><span class="ficon"><img src="images/logos/eat-in.png" alt="Eat In logo"></span><span class="fname">Eat In</span><span class="fdesc">Smart Kitchen Tracker</span><span class="fcue">Read the Write-Up</span></button></li><li><button class="ft" type="button" data-open="ex4"><span class="ficon"><img src="images/logos/focus-tube.png" alt="Focus Tube logo"></span><span class="fname">Focus Tube</span><span class="fdesc">Pomodoro Timer</span><span class="fcue">Read the Write-Up</span></button></li></ul></div><div class="fcol"><h3>Planning &amp; Routines</h3><ul class="feat"><li><button class="ft" type="button" data-open="ex5"><span class="ficon"><svg viewBox="0 0 120 120" role="img" aria-label="Semesterly logo"><rect width="120" height="120" fill="#C81E63"/><rect x="26" y="32" width="68" height="62" rx="9" fill="none" stroke="#fff" stroke-width="5"/><path d="M26 50h68" stroke="#fff" stroke-width="5"/><path d="M44 24v16M76 24v16" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M45 72l10 9 19-19" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="fname">Semesterly</span><span class="fdesc">Comprehensive Planner</span><span class="fcue">Read the Write-Up</span></button></li><li><button class="ft" type="button" data-open="ex6"><span class="ficon"><svg viewBox="0 0 120 120" role="img" aria-label="Curl Care logo"><rect width="120" height="120" fill="#5B2346"/><path d="M60 96c-16 0-26-10-26-23 0-11 8-19 18-19 8 0 14 6 14 13 0 6-4 10-9 10-4 0-7-3-7-6" fill="none" stroke="#F7C9DC" stroke-width="6" stroke-linecap="round"/><path d="M60 96c16 0 26-10 26-23" fill="none" stroke="#F7C9DC" stroke-width="6" stroke-linecap="round"/><path d="M78 22c7 10 11 16 11 21a11 11 0 0 1-22 0c0-5 4-11 11-21z" fill="#7FC4E8"/></svg></span><span class="fname">Curl Care</span><span class="fdesc">Hair Progress Tracker</span><span class="fcue">Read the Write-Up</span></button></li></ul></div></div>
+    </section>
+
+    <section class="card" id="skills" aria-labelledby="sk-h">
+      <h2 id="sk-h">Skills</h2>
+      <p class="sub">What my tools demonstrate.</p>
+      <ul class="sklist"><li class="skrow"><span class="skicon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 21h14M6 7h12M6 7l-3 7a3 3 0 0 0 6 0zM18 7l-3 7a3 3 0 0 0 6 0z"/></svg></span><div class="skbody"><h3>Legal Judgment &amp; Accuracy</h3><p class="skmeta"><span class="mlogos"><span class="mlogo"><svg viewBox="0 0 120 120" role="img" aria-label="The Competition Tower logo"><rect width="120" height="120" fill="#0C3B66"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"><path d="M38 100V34l22-14 22 14v66z"/><path d="M38 50h44M38 66h44M38 82h44"/></g><rect x="53" y="88" width="14" height="12" fill="#fff"/><path d="M60 20V10" stroke="#fff" stroke-width="4"/><path d="M60 10l12 4-12 4z" fill="#E9A93A"/><path d="M24 100h72" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg></span><span class="mlogo"><img src="images/logos/charge.png" alt="CHARGE Philly logo"></span></span><span>The Competition Tower and CHARGE Philly</span></p><ul class="quotes"><li><button type="button" class="qtool linkish" data-open="ex1">The Competition Tower</button><p class="skdesc">The briefing distinguishes when a development occurred from when an article about it was published, and primary sources, such as the court opinion, docket, or agency filing, confirm each item&#x27;s date and substance.</p></li><li class="extra" hidden><button type="button" class="qtool linkish" data-open="ex2">CHARGE Philly</button><p class="skdesc">The legal framework is grounded in Section 7 of the Clayton Act, the 2023 Merger Guidelines, and case law, and the analysis separates financial harm to insured patients from broader community harm to uninsured patients.</p></li></ul><button type="button" class="showmore" aria-expanded="false" data-n="1">Show 1 More Example</button></div></li><li class="skrow"><span class="skicon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12l2 2 4-4"/><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/></svg></span><div class="skbody"><h3>Testing &amp; Verification</h3><p class="skmeta"><span class="mlogos"><span class="mlogo"><svg viewBox="0 0 120 120" role="img" aria-label="The Competition Tower logo"><rect width="120" height="120" fill="#0C3B66"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"><path d="M38 100V34l22-14 22 14v66z"/><path d="M38 50h44M38 66h44M38 82h44"/></g><rect x="53" y="88" width="14" height="12" fill="#fff"/><path d="M60 20V10" stroke="#fff" stroke-width="4"/><path d="M60 10l12 4-12 4z" fill="#E9A93A"/><path d="M24 100h72" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg></span><span class="mlogo"><img src="images/logos/eat-in.png" alt="Eat In logo"></span><span class="mlogo"><img src="images/logos/focus-tube.png" alt="Focus Tube logo"></span><span class="mlogo"><img src="images/logos/charge.png" alt="CHARGE Philly logo"></span></span><span>The Competition Tower, Eat In, Focus Tube, and CHARGE Philly</span></p><ul class="quotes"><li><button type="button" class="qtool linkish" data-open="ex1">The Competition Tower</button><p class="skdesc">Five daily test runs checked every link, date, and claim against its underlying source.</p></li><li class="extra" hidden><span class="qtools"><button type="button" class="qtool linkish" data-open="ex3">Eat In</button>, <button type="button" class="qtool linkish" data-open="ex4">Focus Tube</button>, and <button type="button" class="qtool linkish" data-open="ex2">CHARGE Philly</button></span><p class="skdesc">Hands-on testing on physical phones, tablets, and laptops verified Claude's simulated testing across screen sizes.</p></li></ul><button type="button" class="showmore" aria-expanded="false" data-n="1">Show 1 More Example</button></div></li><li class="skrow"><span class="skicon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/><path d="M20 20l-4-4"/></svg></span><div class="skbody"><h3>Identifying a Problem</h3><p class="skmeta"><span class="mlogos"><span class="mlogo"><img src="images/logos/focus-tube.png" alt="Focus Tube logo"></span><span class="mlogo"><img src="images/logos/eat-in.png" alt="Eat In logo"></span><span class="mlogo"><img src="images/logos/charge.png" alt="CHARGE Philly logo"></span><span class="mlogo"><svg viewBox="0 0 120 120" role="img" aria-label="Semesterly logo"><rect width="120" height="120" fill="#C81E63"/><rect x="26" y="32" width="68" height="62" rx="9" fill="none" stroke="#fff" stroke-width="5"/><path d="M26 50h68" stroke="#fff" stroke-width="5"/><path d="M44 24v16M76 24v16" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M45 72l10 9 19-19" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span><span>Focus Tube, Eat In, CHARGE Philly, and Semesterly</span></p><ul class="quotes"><li><button type="button" class="qtool linkish" data-open="ex4">Focus Tube</button><p class="skdesc">Running a Pomodoro timer and YouTube or Spotify in separate tabs clutters the screen, breaks focus, and leaves students without one cohesive study environment.</p></li><li class="extra" hidden><button type="button" class="qtool linkish" data-open="ex3">Eat In</button><p class="skdesc">Without a clear view of what's in their kitchen, people overspend on delivery and let the ingredients they already have go to waste.</p></li><li class="extra" hidden><button type="button" class="qtool linkish" data-open="ex2">CHARGE Philly</button><p class="skdesc">Standard review of hospital mergers overlooks harms to uninsured patients, and inaccessible antitrust language keeps residents from understanding or challenging them.</p></li><li class="extra" hidden><button type="button" class="qtool linkish" data-open="ex5">Semesterly</button><p class="skdesc">Commercial planners, digital or physical, lack the flexibility and range students need to balance professional, academic, and personal commitments in one place.</p></li></ul><button type="button" class="showmore" aria-expanded="false" data-n="3">Show 3 More Examples</button></div></li><li class="skrow"><span class="skicon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></span><div class="skbody"><h3>Building a Tool</h3><p class="skmeta"><span class="mlogos"><span class="mlogo"><img src="images/logos/focus-tube.png" alt="Focus Tube logo"></span><span class="mlogo"><img src="images/logos/eat-in.png" alt="Eat In logo"></span><span class="mlogo"><img src="images/logos/charge.png" alt="CHARGE Philly logo"></span><span class="mlogo"><svg viewBox="0 0 120 120" role="img" aria-label="Semesterly logo"><rect width="120" height="120" fill="#C81E63"/><rect x="26" y="32" width="68" height="62" rx="9" fill="none" stroke="#fff" stroke-width="5"/><path d="M26 50h68" stroke="#fff" stroke-width="5"/><path d="M44 24v16M76 24v16" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M45 72l10 9 19-19" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span><span>Focus Tube, Eat In, CHARGE Philly, and Semesterly</span></p><ul class="quotes"><li><button type="button" class="qtool linkish" data-open="ex4">Focus Tube</button><p class="skdesc">Focus Tube syncs a Pomodoro timer with YouTube and Spotify in one window and pauses playback during breaks.</p></li><li class="extra" hidden><button type="button" class="qtool linkish" data-open="ex3">Eat In</button><p class="skdesc">A virtual fridge and pantry sort groceries, track freshness, and suggest recipes from ingredients already on hand.</p></li><li class="extra" hidden><button type="button" class="qtool linkish" data-open="ex2">CHARGE Philly</button><p class="skdesc">Interactive tools translate merger review into plain terms, from patient access scores to a public comment drafter.</p></li><li class="extra" hidden><button type="button" class="qtool linkish" data-open="ex5">Semesterly</button><p class="skdesc">One planner brings classes, deadlines, habits, and study time together, and users tailor it to their own goals.</p></li></ul><button type="button" class="showmore" aria-expanded="false" data-n="3">Show 3 More Examples</button></div></li><li class="skrow"><span class="skicon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></span><div class="skbody"><h3>Continuous Improvement</h3><p class="skmeta"><span class="mlogos"><span class="mlogo"><img src="images/logos/focus-tube.png" alt="Focus Tube logo"></span><span class="mlogo"><img src="images/logos/eat-in.png" alt="Eat In logo"></span></span><span>Focus Tube and Eat In</span></p><ul class="quotes"><li><button type="button" class="qtool linkish" data-open="ex4">Focus Tube</button><p class="skdesc">User feedback led to adding Spotify syncing to what began as a YouTube-only app.</p></li><li class="extra" hidden><button type="button" class="qtool linkish" data-open="ex3">Eat In</button><p class="skdesc">Sorting rules were refined to match whole words, no longer sorting watermelon under water just because it contains &ldquo;water.&rdquo;</p></li></ul><button type="button" class="showmore" aria-expanded="false" data-n="1">Show 1 More Example</button></div></li><li class="skrow"><span class="skicon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg></span><div class="skbody"><h3>Usability &amp; Customization</h3><p class="skmeta"><span class="mlogos"><span class="mlogo"><img src="images/logos/eat-in.png" alt="Eat In logo"></span><span class="mlogo"><img src="images/logos/focus-tube.png" alt="Focus Tube logo"></span><span class="mlogo"><img src="images/logos/charge.png" alt="CHARGE Philly logo"></span></span><span>Eat In, Focus Tube, and CHARGE Philly</span></p><ul class="quotes"><li><span class="qtools"><button type="button" class="qtool linkish" data-open="ex3">Eat In</button>, <button type="button" class="qtool linkish" data-open="ex4">Focus Tube</button>, and <button type="button" class="qtool linkish" data-open="ex2">CHARGE Philly</button></span><p class="skdesc">Engaging tutorials show new users how each app works, and Eat In&#x27;s interactive tutorial lets them practice in a sample kitchen first.</p></li><li class="extra" hidden><button type="button" class="qtool linkish" data-open="ex3">Eat In</button><p class="skdesc">Users can personalize their digital fridge and pantry with magnets, uploaded photos, typed sticky notes, and hand-drawn or pixel-art drawings.</p></li><li class="extra" hidden><button type="button" class="qtool linkish" data-open="ex4">Focus Tube</button><p class="skdesc">The Moods feature saves combinations of backgrounds and sounds, so users can curate specific vibes for different tasks.</p></li></ul><button type="button" class="showmore" aria-expanded="false" data-n="2">Show 2 More Examples</button></div></li><li class="skrow"><span class="skicon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1 0 1.5-.7 1.5-1.5 0-.4-.2-.8-.4-1.1-.3-.3-.4-.7-.4-1.1 0-.8.7-1.5 1.5-1.5H16a5 5 0 0 0 5-5c0-4.4-4-7.8-9-7.8z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7.5" r="1"/><circle cx="15" cy="8" r="1"/></svg></span><div class="skbody"><h3>Design &amp; Branding</h3><p class="skmeta"><span class="mlogos"><span class="mlogo"><img src="images/logos/eat-in.png" alt="Eat In logo"></span><span class="mlogo"><img src="images/logos/focus-tube.png" alt="Focus Tube logo"></span><span class="mlogo"><svg viewBox="0 0 120 120" role="img" aria-label="The Competition Tower logo"><rect width="120" height="120" fill="#0C3B66"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"><path d="M38 100V34l22-14 22 14v66z"/><path d="M38 50h44M38 66h44M38 82h44"/></g><rect x="53" y="88" width="14" height="12" fill="#fff"/><path d="M60 20V10" stroke="#fff" stroke-width="4"/><path d="M60 10l12 4-12 4z" fill="#E9A93A"/><path d="M24 100h72" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg></span></span><span>Eat In, Focus Tube, and The Competition Tower</span></p><ul class="quotes"><li><span class="qtools"><button type="button" class="qtool linkish" data-open="ex3">Eat In</button> and <button type="button" class="qtool linkish" data-open="ex4">Focus Tube</button></span><p class="skdesc">Original logos, loading screens, and color schemes give Eat In and Focus Tube a distinctive, familiar identity, with names and logos that save to users' home screens.</p></li><li class="extra" hidden><button type="button" class="qtool linkish" data-open="ex1">The Competition Tower</button><p class="skdesc">The briefing takes the form of an interactive building, with a floor for each of six categories, to signal priority and keep dense news engaging and uncluttered.</p></li></ul><button type="button" class="showmore" aria-expanded="false" data-n="1">Show 1 More Example</button></div></li></ul>
+    </section>
+
+    <section class="card" id="launch" aria-labelledby="launch-h">
+      <h2 id="launch-h">Open a Tool</h2>
+      <p class="sub">Try each tool live. Links open in a new tab.</p>
+      <ul class="slist"><li><a href="https://tsaccoh.github.io/CHARGE-Philly-Hospital-Mergers-App/" target="_blank" rel="noopener"><span class="sicon"><img src="images/logos/charge.png" alt="CHARGE Philly logo"></span><span><b>CHARGE Philly</b><small>Live on GitHub</small></span></a></li><li><a href="https://claude.ai/artifact/FQe6b3CoeF5eaDte7vJqEJ" target="_blank" rel="noopener"><span class="sicon"><svg viewBox="0 0 120 120" role="img" aria-label="The Competition Tower logo"><rect width="120" height="120" fill="#0C3B66"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"><path d="M38 100V34l22-14 22 14v66z"/><path d="M38 50h44M38 66h44M38 82h44"/></g><rect x="53" y="88" width="14" height="12" fill="#fff"/><path d="M60 20V10" stroke="#fff" stroke-width="4"/><path d="M60 10l12 4-12 4z" fill="#E9A93A"/><path d="M24 100h72" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg></span><span><b>The Competition Tower</b><small>Claude artifact</small></span></a></li><li><a href="https://tsaccoh.github.io/Eat-In-/#home" target="_blank" rel="noopener"><span class="sicon"><img src="images/logos/eat-in.png" alt="Eat In logo"></span><span><b>Eat In</b><small>Live on GitHub</small></span></a></li><li><a href="https://tsaccoh.github.io/Focus-Tube-2.0/" target="_blank" rel="noopener"><span class="sicon"><img src="images/logos/focus-tube.png" alt="Focus Tube logo"></span><span><b>Focus Tube</b><small>Live on GitHub</small></span></a></li><li><a href="https://tsaccoh.github.io/Semesterly/" target="_blank" rel="noopener"><span class="sicon"><svg viewBox="0 0 120 120" role="img" aria-label="Semesterly logo"><rect width="120" height="120" fill="#C81E63"/><rect x="26" y="32" width="68" height="62" rx="9" fill="none" stroke="#fff" stroke-width="5"/><path d="M26 50h68" stroke="#fff" stroke-width="5"/><path d="M44 24v16M76 24v16" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M45 72l10 9 19-19" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>Semesterly</b><small>Live on GitHub</small></span></a></li><li><a href="https://tsaccoh.github.io/Curl-Care-/" target="_blank" rel="noopener"><span class="sicon"><svg viewBox="0 0 120 120" role="img" aria-label="Curl Care logo"><rect width="120" height="120" fill="#5B2346"/><path d="M60 96c-16 0-26-10-26-23 0-11 8-19 18-19 8 0 14 6 14 13 0 6-4 10-9 10-4 0-7-3-7-6" fill="none" stroke="#F7C9DC" stroke-width="6" stroke-linecap="round"/><path d="M60 96c16 0 26-10 26-23" fill="none" stroke="#F7C9DC" stroke-width="6" stroke-linecap="round"/><path d="M78 22c7 10 11 16 11 21a11 11 0 0 1-22 0c0-5 4-11 11-21z" fill="#7FC4E8"/></svg></span><span><b>Curl Care</b><small>Live on GitHub</small></span></a></li></ul>
+      <p class="disclaimer"><b>Privacy:</b> What you enter stays in your own browser, and I cannot see it. Eat In and Focus Tube send nothing to an AI model, and Semesterly keeps its Claude feature optional. In CHARGE Philly, shared portfolios are visible to anyone with the link, so, as the tool instructs, do not include private patient information.</p>
+    </section>
+
+    <section class="card" id="faq" aria-labelledby="faq-h">
+      <h2 id="faq-h">FAQ</h2>
+      <p class="sub">Questions about using my apps.</p>
+
+      <div class="home-add">
+        <h3>Add My Apps to Your Home Screen</h3>
+        <p class="ha-lead"><a href="#launch">Open a Tool</a> above, then follow the steps for your device.</p>
+        <div class="ha-tabs" role="tablist" aria-label="Your device">
+          <button type="button" role="tab" id="ha-t-ios" aria-controls="ha-p-ios" aria-selected="true">iPhone &amp; iPad</button>
+          <button type="button" role="tab" id="ha-t-and" aria-controls="ha-p-and" aria-selected="false" tabindex="-1">Android</button>
+          <button type="button" role="tab" id="ha-t-pc" aria-controls="ha-p-pc" aria-selected="false" tabindex="-1">Computer</button>
+        </div>
+        <ol class="ha-steps" role="tabpanel" id="ha-p-ios" aria-labelledby="ha-t-ios">
+          <li>Open the app's link in <b>Safari</b>.</li>
+          <li>Tap the <b>Share</b> button (the square with an arrow pointing up).</li>
+          <li>Scroll down and tap <b>Add to Home Screen</b>, then tap <b>Add</b>.</li>
+        </ol>
+        <ol class="ha-steps" role="tabpanel" id="ha-p-and" aria-labelledby="ha-t-and" hidden>
+          <li>Open the app's link in <b>Chrome</b>.</li>
+          <li>Tap the <b>⋮</b> menu in the top right corner.</li>
+          <li>Tap <b>Add to Home screen</b> or <b>Install app</b>, then confirm.</li>
+        </ol>
+        <ol class="ha-steps" role="tabpanel" id="ha-p-pc" aria-labelledby="ha-t-pc" hidden>
+          <li>Open the app's link in <b>Chrome</b> or <b>Edge</b>.</li>
+          <li>Click the <b>Install</b> icon at the right end of the address bar.</li>
+          <li>Click <b>Install</b>. On a Mac in Safari, choose <b>File → Add to Dock</b> instead.</li>
+        </ol>
+      </div>
+
+      <div class="faqs">
+        <details><summary>Do I need a Claude account?</summary>
+          <p>No. Eat In, Focus Tube, Semesterly, and Curl Care work without one. CHARGE Philly works without one too, but its Claude features only run when it is opened on claude.ai while you are signed in.</p></details>
+        <details><summary>Where is my information saved?</summary>
+          <p>In your own browser, on your own device. Because of that, clearing your browser data, switching browsers, or changing devices can erase what you saved, so back up anything you want to keep.</p></details>
+        <details><summary>What about my privacy?</summary>
+          <p>What you enter stays in your own browser, and I cannot see it. Eat In and Focus Tube send nothing to an AI model, and Semesterly keeps its Claude feature optional. In CHARGE Philly, shared portfolios are visible to anyone with the link, so, as the tool instructs, do not include private patient information.</p></details>
+        <details><summary>Do the apps work offline?</summary>
+          <p>Eat In works offline once it is saved to your home screen. Focus Tube needs a connection to play YouTube and Spotify.</p></details>
+        <details><summary>Do the apps use AI?</summary>
+          <p>I built every app with Claude. Eat In and Focus Tube contain no AI once published. CHARGE Philly's deal decoder, simulations, and comment letters use Claude, and Semesterly has an optional "Fix time with Claude" feature.</p></details>
+      </div>
+    </section>
+
+  </div>
+
+</main>
+
+<dialog class="photo-view" id="photo-view" aria-label="Profile photo">
+  <div class="pv-head"><span>Tigidankay &ldquo;TK&rdquo; Saccoh</span><button type="button" class="pv-close" aria-label="Close photo">&times;</button></div>
+  <img src="images/headshot.jpg" alt="Tigidankay Saccoh, smiling, in a navy blazer and white shirt" width="800" height="959">
+</dialog>
+<footer class="foot"><span>Tigidankay Saccoh, Howard University School of Law, May 2027</span></footer>
+
+  <dialog class="writeup" id="ex1" aria-labelledby="ex1-h">
+  <button class="close" type="button" aria-label="Close write-up">Close</button>
+  <article class="exhibit">
+    <div class="ex-head">
+      <a class="hlogo" href="https://claude.ai/artifact/FQe6b3CoeF5eaDte7vJqEJ" target="_blank" rel="noopener" title="Open the tool"><svg viewBox="0 0 120 120" role="img" aria-label="The Competition Tower logo"><rect width="120" height="120" fill="#0C3B66"/><g fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"><path d="M38 100V34l22-14 22 14v66z"/><path d="M38 50h44M38 66h44M38 82h44"/></g><rect x="53" y="88" width="14" height="12" fill="#fff"/><path d="M60 20V10" stroke="#fff" stroke-width="4"/><path d="M60 10l12 4-12 4z" fill="#E9A93A"/><path d="M24 100h72" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg></a>
+      <div>
+        <p class="exno">Professional</p>
+        <h2 id="ex1-h">The Competition Tower: Daily Antitrust Briefing</h2>
+        <p class="lede"><span class="num">I. Summary</span>This is an automated reporting tool that recounts the latest in Antitrust news and developments, intended to serve professionals working in Antitrust law.</p>
+      </div>
+    </div>
+    <div class="ex-body">
+      <aside><div class="aside-in">
+        <h3>VIII. See It</h3>
+        <a class="btn primary" href="https://claude.ai/artifact/FQe6b3CoeF5eaDte7vJqEJ" target="_blank" rel="noopener">Open The Competition Tower<small>Claude artifact</small></a>
+      </div></aside>
+      <div class="sections">
+        <figure class="showcase">
+          <div class="dev dev-laptop" data-switch>
+            <div class="screens-tabs" role="group" aria-label="Choose a screen"><button type="button" aria-pressed="true" data-i="0">Daily Briefing</button></div>
+            <div class="laptop"><div class="lid"><span class="lcam" aria-hidden="true"></span><div class="screen"><img src="images/competition-tower.jpg" alt="The Competition Tower briefing for November 13, 2026: an illustrated building with six levels and a Records Room, open to Level 3, the Boardroom, showing a merger development with its date, sources, verification note, and a Reported, partly verified label" width="1400" height="893" loading="lazy" data-cap="Level 3, the Boardroom, in the November 13, 2026 briefing"></div></div><div class="base" aria-hidden="true"><span></span></div></div>
+            <p class="devcap">Level 3, the Boardroom, in the November 13, 2026 briefing</p>
+          </div>
+        </figure>
+
+        <section><span class="num">II.</span><div><h3>The Problem</h3>
+          <p>I wanted to create a tool that would help antitrust professionals stay informed efficiently and systematically. The growing influence of frontier AI companies has brought new antitrust questions to the forefront, requiring attorneys to follow developments across litigation, regulation, mergers, and corporate practices. These developments demonstrate how quickly the field is evolving and why practitioners need reliable, timely reporting.</p></div></section>
+        <section><span class="num">III.</span><div><h3>What I Built</h3>
+          <p>I built The Competition Tower, a daily antitrust briefing generated by Claude in Cowork and delivered through a scheduled task. Every morning at approximately 8 a.m. Eastern, the tool publishes an interactive webpage designed as a building, with separate floors covering six categories: (1) AI and antitrust, including frontier labs' positions on slowing AI development and related litigation; (2) court decisions affecting antitrust litigation and client counseling; (3) mergers raising significant antitrust questions; (4) business practices that could facilitate coordination; (5) Kirkland &amp; Ellis's antitrust practice; and (6) other developments affecting antitrust practice.</p>
+          <p>Three instructions guide the tool. First, I instructed Claude to link to a source the tool actually found and read, so I can check its claims. Second, I instructed Claude to distinguish between the date of a development and the date an article about it is published, and to include only developments that occurred on the day of the briefing. Third, the tool must apply a strict relevance filter. If a category has no material developments, the brief must report, "nothing significant happening during this period."</p></div></section>
+        <section><span class="num">IV.</span><div><h3>How I Tested It</h3>
+          <p>Over five daily runs, I opened every link, checked each date against the underlying source, and assessed whether the source supported the briefing's claims. I found that the items were generally supported, although two reflected older developments that had resurfaced.</p></div></section>
+        <section><span class="num">V.</span><div><h3>What I Changed</h3>
+          <p>Initially, the tool covered developments across multiple days, so older stories reappeared in subsequent briefings. I revised the prompt to restrict results to developments occurring on the day of each run. Afterward, the tool moved older stories into the Records Room, explaining that their underlying developments predated the briefing day. Although this reduced repetition, it also revealed how little significant antitrust news may emerge before an 8 a.m. briefing.</p></div></section>
+        <section><span class="num">VI.</span><div><h3>Limits and Supervision</h3>
+          <p>The tool's main limitation is that its morning schedule means it misses developments that occur later that day.</p>
+          <p>Before relying on any item, I open the primary source—such as the court opinion, docket, or agency filing—and independently confirm its date and substance. I treat items labeled "summary only" or "not located" as research leads rather than established facts. I also check Kirkland's website and agency pages directly. The briefing helps me identify where to look; it does not replace independent research.</p></div></section>
+        <section><span class="num">VII.</span><div><h3>What This Shows</h3>
+          <p>Building The Competition Tower demonstrates my ability to translate professional judgment into instructions an AI tool can follow and that I can independently evaluate. Rather than simply prompting AI to find antitrust news, I set requirements for source links, development dates, verification labels, and how to handle uncertain information.</p>
+          <p>The project also strengthened my ability to critically evaluate AI-generated legal research. I had to identify outdated developments, distinguish publication dates from event dates, and assess whether sources actually supported the reported claims. Ultimately, I learned that an effective legal AI tool requires more than automation: it requires thoughtful instructions, consistent testing, and human supervision.</p></div></section>
+      </div>
+    </div>
+  <nav class="pager" aria-label="Other tools"><button type="button" data-open="ex2">Previous: CHARGE Philly</button><button type="button" data-open="ex3">Next: Eat In</button></nav>
+  </article>
+</dialog>
+
+  <!-- EXHIBIT 2 -->
+  <dialog class="writeup" id="ex2" aria-labelledby="ex2-h">
+  <button class="close" type="button" aria-label="Close write-up">Close</button>
+  <article class="exhibit">
+    <div class="ex-head">
+      <a class="hlogo" href="https://tsaccoh.github.io/CHARGE-Philly-Hospital-Mergers-App/" target="_blank" rel="noopener" title="Open on GitHub"><img src="images/logos/charge.png" alt="CHARGE Philly logo"></a>
+      <div>
+        <p class="exno">Professional</p>
+        <h2 id="ex2-h">CHARGE Philly Antitrust Merger Tool</h2>
+        <p class="lede"><span class="num">I. Summary</span>I built CHARGE Philly (Community Health Advocacy Resource Guide for Equity) to help Philadelphia residents, organizers, and students understand how hospital mergers and closures affect Black, brown, and uninsured patients, and to write public comments to the Federal Trade Commission (FTC) challenging such mergers.</p>
+      </div>
+    </div>
+    <div class="ex-body">
+      <aside><div class="aside-in">
+        <h3>VIII. See It</h3>
+        <a class="btn primary" href="https://tsaccoh.github.io/CHARGE-Philly-Hospital-Mergers-App/" target="_blank" rel="noopener">Open CHARGE Philly<small>GitHub version</small></a>
+        <a class="btn" href="https://claude.ai/artifact/7y17uDFB5SpepLenBvDvdh" target="_blank" rel="noopener">Open the Claude version<small>Claude artifact</small></a>
+      </div></aside>
+      <div class="sections">
+        <figure class="showcase">
+          <div class="dev dev-laptop" data-switch>
+            <div class="screens-tabs" role="group" aria-label="Choose a screen"><button type="button" aria-pressed="true" data-i="0">Patient Creator</button><button type="button" aria-pressed="false" data-i="1">Care Map</button><button type="button" aria-pressed="false" data-i="2">Comment Drafter</button></div>
+            <div class="laptop"><div class="lid"><span class="lcam" aria-hidden="true"></span><div class="screen"><img src="images/charge-patient.jpg" alt="CHARGE Philly patient creator: building a character named Denise with a ZIP code, insurance, transportation, and conditions, and her care-access odds score of 48 out of 100" width="1400" height="1012" loading="lazy" data-cap="Patient Creator: build a patient and see their care-access odds"><img src="images/charge-map.jpg" alt="CHARGE Philly care map: hospitals around Chester, Delaware County in January 2018 with the nearest ER and trauma center distances" width="1400" height="1012" loading="lazy" hidden data-cap="Care Map: how far care is, then and now"><img src="images/charge-comment.jpg" alt="CHARGE Philly comment drafter: fields for what you are writing about, who you are, where to send it, and your experience, with a Write my comment button" width="1400" height="1016" loading="lazy" hidden data-cap="Comment Drafter: Claude drafts a public comment you review and send yourself"></div></div><div class="base" aria-hidden="true"><span></span></div></div>
+            <p class="devcap">Patient Creator: build a patient and see their care-access odds</p>
+          </div>
+        </figure>
+
+        <section><span class="num">II.</span><div><h3>The Problem</h3>
+          <p>Antitrust review of hospital mergers often focuses on whether a transaction will significantly increase prices for commercially insured patients. Under this framework, a merger may pass even when it leads to the closure of local hospitals and emergency units in underserved neighborhoods. This does not alert people to the danger hospital consolidations can pose to their communities. This lack of knowledge prevents advocacy efforts.</p></div></section>
+        <section><span class="num">III.</span><div><h3>What I Built</h3>
+          <p>I built CHARGE Philly using Claude Code and published it as a Claude artifact, with a standalone version on GitHub that users can save to their phone's home screen.</p>
+          <p>I organized the tool around several interactive features. (1) A character builder estimates a patient's access to care, while an ER-trip timeline illustrates how travel distances change as hospitals close. (2) A clickable map tracks 18 hospital closures and deals. (3) A "Play the Regulator" game includes a price-increase calculator, a reasoning score, and a simulation of the five years following a regulatory decision. (4) The advocacy section includes a deal decoder and public comment-letter drafter. (5) Users can also store their work in a digital portfolio and collaborate on it with a team. (6) A Glossary explains antitrust terms. I grounded the legal framework in Section 7 of the Clayton Act, the 2023 Merger Guidelines, and case law.</p>
+          <p>Three instructions guide the tool. First, every factual claim must link to an accessible source. Second, the deal decoder must evaluate whether submitted text makes sense rather than simply count keywords. Incoherent text produces an "Undetermined" result, which the comment-letter drafter cannot use. Third, I separate financial harm to insured patients, who are already accounted for in the current legal framework, from broader community harm to uninsured patients.</p></div></section>
+        <section><span class="num">IV.</span><div><h3>How I Tested It</h3>
+          <p>I tested each feature in a mobile browser after every major change. This process uncovered several functional problems: the comment-letter button failed because two page elements shared a name; an apostrophe in the code broke entire sections; the reasoning score stayed stuck at 3 out of 5 for different patient profiles; and the tool incorrectly treated addresses outside Philadelphia as local. I corrected each problem and retested the affected features before publishing.</p></div></section>
+        <section><span class="num">V.</span><div><h3>What I Changed</h3>
+          <p>One significant revision addressed the deal decoder. Initially, it flagged transactions based on keywords, meaning even incoherent text containing the word "merger" could receive a red-flag score. I rewrote its instructions to require a coherence assessment before assigning a result. Incoherent submissions now receive an "Undetermined" response, which the comment-letter drafter ignores.</p>
+          <p>I also revised the character builder's treatment of language barriers. Initially, it treated all non-English languages equally. I incorporated 2021 national AAMC data to weight language barriers based on the availability of physicians from corresponding racial and ethnic backgrounds. Because I could not locate reliable local Philadelphia-specific figures, I disclosed that limitation.</p></div></section>
+        <section><span class="num">VI.</span><div><h3>Limits and Supervision</h3>
+          <p>Claude's decoder, simulations, and comment letters can misstate facts or overstate harm. Patient-access scores are illustrative, not clinical or actuarial predictions. The language model relies on national, not local, data. Shared portfolios are accessible to anyone with the link, so users should not include private patient information. Before relying on its output, I verify linked sources, confirm deal status, and check every factual claim and citation in a draft comment.</p></div></section>
+        <section><span class="num">VII.</span><div><h3>What This Shows</h3>
+          <p>This tool demonstrates my ability to translate complex antitrust doctrine into accessible tools, test AI-generated output, and design systems that acknowledge uncertainty. I transformed the merger-review price test into an interactive exercise, making often dense antitrust analysis more accessible to the communities it affects.</p></div></section>
+      </div>
+    </div>
+  <nav class="pager" aria-label="Other tools"><span></span><button type="button" data-open="ex1">Next: The Competition Tower</button></nav>
+  </article>
+</dialog>
+
+  <!-- EXHIBIT 3 -->
+  <dialog class="writeup" id="ex3" aria-labelledby="ex3-h">
+  <button class="close" type="button" aria-label="Close write-up">Close</button>
+  <article class="exhibit">
+    <div class="ex-head">
+      <a class="hlogo" href="https://tsaccoh.github.io/Eat-In-/#home" target="_blank" rel="noopener" title="Open on GitHub"><img src="images/logos/eat-in.png" alt="Eat In logo"></a>
+      <div>
+        <p class="exno">Lifestyle &amp; Productivity</p>
+        <h2 id="ex3-h">Eat In: Kitchen Inventory App</h2>
+        <p class="lede"><span class="num">I. Summary</span>I built Eat In to help users reduce food waste and delivery spending by tracking their refrigerator, freezer, and pantry. Instead of browsing restaurants on delivery apps, users can browse their own kitchens, find recipes, and make the most of groceries they already have.</p>
+      </div>
+    </div>
+    <div class="ex-body">
+      <aside><div class="aside-in">
+        <h3>VIII. See It</h3>
+        <a class="btn primary" href="https://tsaccoh.github.io/Eat-In-/#home" target="_blank" rel="noopener">Open Eat In<small>GitHub version</small></a>
+        <a class="btn" href="https://claude.ai/artifact/QfJCD4Di6rL8ve8UwsdPAP#home" target="_blank" rel="noopener">Open the Claude version<small>Claude artifact</small></a>
+      </div></aside>
+      <div class="sections">
+        <figure class="showcase">
+          <div class="devices">
+            <div class="dev dev-phone" data-switch>
+              <div class="screens-tabs" role="group" aria-label="Choose a phone screen"><button type="button" aria-pressed="true" data-i="0">Home</button><button type="button" aria-pressed="false" data-i="1">Fridge</button></div>
+              <div class="shot" data-cap="Eat In home screen, sample kitchen"><div class="phone"><span class="btns" aria-hidden="true"></span><div class="screen"><div class="status" aria-hidden="true"><span class="time">6:51</span><span class="island"></span><span class="ico"><svg viewBox="0 0 60 12" width="36" height="7.5"><g fill="#111"><rect x="0" y="8" width="3" height="4" rx=".6"/><rect x="4.5" y="6" width="3" height="6" rx=".6"/><rect x="9" y="3.5" width="3" height="8.5" rx=".6"/><rect x="13.5" y="1" width="3" height="11" rx=".6"/><path d="M27 11.5l-2-2.2a3 3 0 0 1 4 0zM22.4 6.9a6.6 6.6 0 0 1 9.2 0l-1.5 1.6a4.4 4.4 0 0 0-6.2 0zM19.8 4.2a10.3 10.3 0 0 1 14.4 0l-1.5 1.6a8.1 8.1 0 0 0-11.4 0z"/><rect x="38.5" y="1.5" width="18" height="9" rx="2.6" fill="none" stroke="#111" stroke-opacity=".45" stroke-width="1"/><rect x="40" y="3" width="11.5" height="6" rx="1.4"/><rect x="57.5" y="4.3" width="1.6" height="3.4" rx=".8" fill-opacity=".45"/></g></svg></span></div><img src="images/eat-in.jpg" alt="Eat In home screen: sample kitchen, weekly savings, recipes ready to cook, and items to use before they go bad" width="600" height="1195" loading="lazy"></div></div></div>
+              <div class="shot" data-cap="Eat In virtual fridge, sample kitchen" hidden><div class="phone"><span class="btns" aria-hidden="true"></span><div class="screen"><div class="status" aria-hidden="true"><span class="time">6:51</span><span class="island"></span><span class="ico"><svg viewBox="0 0 60 12" width="36" height="7.5"><g fill="#111"><rect x="0" y="8" width="3" height="4" rx=".6"/><rect x="4.5" y="6" width="3" height="6" rx=".6"/><rect x="9" y="3.5" width="3" height="8.5" rx=".6"/><rect x="13.5" y="1" width="3" height="11" rx=".6"/><path d="M27 11.5l-2-2.2a3 3 0 0 1 4 0zM22.4 6.9a6.6 6.6 0 0 1 9.2 0l-1.5 1.6a4.4 4.4 0 0 0-6.2 0zM19.8 4.2a10.3 10.3 0 0 1 14.4 0l-1.5 1.6a8.1 8.1 0 0 0-11.4 0z"/><rect x="38.5" y="1.5" width="18" height="9" rx="2.6" fill="none" stroke="#111" stroke-opacity=".45" stroke-width="1"/><rect x="40" y="3" width="11.5" height="6" rx="1.4"/><rect x="57.5" y="4.3" width="1.6" height="3.4" rx=".8" fill-opacity=".45"/></g></svg></span></div><img src="images/eat-in-fridge.jpg" alt="Eat In fridge screen: produce, dairy and eggs, and frozen shelves with freshness bars and quantities" width="600" height="1168" loading="lazy"></div></div></div>
+              <p class="devcap">Eat In home screen, sample kitchen</p>
+            </div>
+            <div class="dev dev-ipad" data-switch>
+              <div class="screens-tabs" role="group" aria-label="Choose an iPad screen"><button type="button" aria-pressed="true" data-i="0">Interactive Tutorial</button><button type="button" aria-pressed="false" data-i="1">Customize</button><button type="button" aria-pressed="false" data-i="2">Share Progress</button></div>
+              <div class="ipad"><span class="cam" aria-hidden="true"></span><div class="screen"><img src="images/eat-in-ipad-tutorial.jpg" alt="Eat In interactive tutorial on iPad, step 3 of 7: Add the meals you love, with a Spinach and Cheddar Egg Muffins card comparing delivered and cooked prices" width="1200" height="900" loading="lazy" data-cap="Interactive tutorial, step 3 of 7, on iPad"><img src="images/eat-in-ipad.jpg" alt="Eat In on iPad in landscape, showing the Customize your fridge panel with color, style, notes, pictures, and magnets" width="1200" height="900" loading="lazy" hidden data-cap="Customizing the fridge on iPad"><img src="images/eat-in-ipad-share.jpg" alt="Eat In on iPad showing the Share your progress panel with a Certificate of Eating In preview" width="1200" height="900" loading="lazy" hidden data-cap="Sharing a progress certificate on iPad"></div></div>
+              <p class="devcap">Interactive tutorial, step 3 of 7, on iPad</p>
+            </div>
+          </div>
+        </figure>
+
+        <section><span class="num">II.</span><div><h3>The Problem</h3>
+          <p>People often order takeout not because they have nothing at home, but usually out of defeat. I wanted to create a tool to help users track what enters and leaves their kitchen, so users can optimize the ingredients they do have and reduce waste.</p></div></section>
+        <section><span class="num">III.</span><div><h3>What I Built</h3>
+          <p>I built Eat In using Claude Code and published it as a Claude artifact, with a standalone GitHub Pages version that users can save to their phone's home screen. The app contains no AI, works offline once saved, and stores all information on the user's device.</p>
+          <p>I organized it around six features: (1) a virtual refrigerator and pantry that automatically sorts groceries, tracks quantities and freshness, and lets users move items between storage areas; (2) a sample kitchen and interactive tutorial that lets first-time users practice without changing their actual inventory; (3) customization features that let users decorate their kitchen with magnets, photos, notes, and original drawings; (4) a shopping list that transfers purchased items directly into inventory; (5) a Cookbook and Meal Log that prioritize recipes based on available ingredients and track meals users prepare; and (6) savings, goals, and sharing features that calculate money saved by cooking, track progress toward personal goals, award badges, and generate shareable progress certificates.</p>
+          <p>Two rules guided my build. First, the sample kitchen must remain separate from the user's actual inventory. Second, any action that deletes information must require confirmation and explain exactly what the user will lose.</p></div></section>
+        <section><span class="num">IV.</span><div><h3>How I Tested It</h3>
+          <p>I tested the app using Claude's simulated mobile browser across three screen sizes: an iPhone SE, iPhone 13, and Pixel 7. Claude provided screenshots for me to review. I also independently tested the app on my iPad Air, MacBook Air, and iPhone 17 Pro Max. This let me identify problems across devices rather than relying solely on simulated testing.</p></div></section>
+        <section><span class="num">V.</span><div><h3>What I Changed</h3>
+          <p>First, the automatic sorting system mistakenly classified "watermelon" as water because it matched words within other words. I changed the rule to recognize whole words and added specific fruit classifications.</p>
+          <p>I changed the app to resize labels until they fit after noticing long food labels were getting cut off on narrow containers.</p>
+          <p>Third, I instructed the app to treat restaurant leftovers as meals and let users save those dishes as recipes to try making at home later. Before this, leftovers were recognized as kitchen ingredients, which doesn't reflect real life.</p>
+          <p>I also added confirmation and undo features to protect users' inventories and prevented accidental webpage zooming that disrupted the app's layout on mobile devices.</p></div></section>
+        <section><span class="num">VI.</span><div><h3>Limits and Supervision</h3>
+          <p>Because Eat In stores information in the phone's browser, clearing browser data, changing devices, or switching browsers can erase a user's kitchen. The app also relies on manually inputted information and fixed sorting rules, so users must correct misplaced items. Additionally, users must independently inspect food and check package dates to confirm Claude's general recommendations about food freshness.</p></div></section>
+        <section><span class="num">VII.</span><div><h3>What This Shows</h3>
+          <p>This project demonstrates four skills. First, I can test my work systematically and identify functional failures rather than assuming the initial output works. Second, I can troubleshoot technical problems by refining instructions and testing whether revisions actually resolve them. Third, I prioritize user-centered design by anticipating how first-time users might navigate the app, make mistakes, or accidentally lose information. Finally, I bring creativity and branding to my work. I developed an original logo, created a branded loading screen, and configured the GitHub icon files so users see Eat In's name and logo when saving it to their home screens.</p></div></section>
+      </div>
+    </div>
+  <nav class="pager" aria-label="Other tools"><button type="button" data-open="ex1">Previous: The Competition Tower</button><button type="button" data-open="ex4">Next: Focus Tube</button></nav>
+  </article>
+</dialog>
+
+  <!-- EXHIBIT 4 -->
+  <dialog class="writeup" id="ex4" aria-labelledby="ex4-h">
+  <button class="close" type="button" aria-label="Close write-up">Close</button>
+  <article class="exhibit">
+    <div class="ex-head">
+      <a class="hlogo" href="https://tsaccoh.github.io/Focus-Tube-2.0/" target="_blank" rel="noopener" title="Open on GitHub"><img src="images/logos/focus-tube.png" alt="Focus Tube logo"></a>
+      <div>
+        <p class="exno">Lifestyle &amp; Productivity</p>
+        <h2 id="ex4-h">Focus Tube</h2>
+        <p class="lede"><span class="num">I. Summary</span>I built Focus Tube, a free, mobile-friendly web app that combines a Pomodoro timer with user content such as YouTube videos, Spotify playlists, and calming sounds. It synchronizes music with work and break sessions to increase focus during work.</p>
+      </div>
+    </div>
+    <div class="ex-body">
+      <aside><div class="aside-in">
+        <h3>VIII. See It</h3>
+        <a class="btn primary" href="https://tsaccoh.github.io/Focus-Tube-2.0/" target="_blank" rel="noopener">Open Focus Tube<small>GitHub version</small></a>
+        <p class="note">No Claude artifact link because artifacts block YouTube and Spotify players.</p>
+      </div></aside>
+      <div class="sections">
+        <figure class="showcase">
+          <div class="dev dev-ipad dev-solo" data-switch>
+            <div class="screens-tabs" role="group" aria-label="Choose a screen"><button type="button" aria-pressed="true" data-i="0">Focus Session</button><button type="button" aria-pressed="false" data-i="1">Spotify Session</button><button type="button" aria-pressed="false" data-i="2">Welcome Tutorial</button></div>
+            <div class="ipad"><span class="cam" aria-hidden="true"></span><div class="screen"><img src="images/focus-tube-session.jpg" alt="Focus Tube on iPad during a focus session: a 24:56 Pomodoro timer over a YouTube beach video, with ambient sound and Play on breaks controls" width="1200" height="900" loading="lazy" data-cap="A focus session with YouTube playing behind the timer, on iPad"><img src="images/focus-tube-spotify.jpg" alt="Focus Tube on iPad in mini mode: a Spotify Deep Focus playlist playing over a misty forest scene, with a small 24:51 focus timer in the corner" width="1200" height="900" loading="lazy" hidden data-cap="Spotify playlist with the timer in mini mode, on iPad"><img src="images/focus-tube-ipad.jpg" hidden alt="Focus Tube on iPad showing step 1 of 5 of the welcome tutorial, Upload your content, with YouTube and Spotify link instructions" width="1200" height="900" loading="lazy" data-cap="Welcome tutorial, step 1 of 5, on iPad"></div></div>
+            <p class="devcap">A focus session with YouTube playing behind the timer, on iPad</p>
+          </div>
+        </figure>
+
+        <section><span class="num">II.</span><div><h3>The Problem</h3>
+          <p>Most Pomodoro timers just offer a countdown, even though students usually study with music or videos playing in the background. This forces users to manage two separate windows or devices, manually pause their music during breaks, and risk getting distracted when switching between devices, windows, and browsers.</p>
+          <p>I experienced this myself while using Pomofocus alongside YouTube and Spotify. I frequently forgot to pause my music during breaks, and switching tabs to change songs sometimes turned a five-minute break into twenty. I wanted one tool that connected the timer to my music, provided a customizable background, and kept my to-do list alongside the clock.</p></div></section>
+        <section><span class="num">III.</span><div><h3>What I Built</h3>
+          <p>I built Focus Tube with Claude Code and published it on GitHub Pages. Users can save it to their phone or iPad home screens. It requires no account or AI and stores information locally.</p>
+          <p>The app has six main features: (1) a Pomodoro timer that synchronizes with YouTube and Spotify, pausing playback during breaks unless users enable continuous play; (2) full-screen and mini modes, a tutorial, and controls to dim, tint, or blur backgrounds; (3) built-in rain, white, and brown noise, with options to layer sounds or upload audio; (4) customizable animated scenes, photos, videos, and gradients; (5) Moods, which save combinations of backgrounds and sounds for different activities; and (6) a to-do list that estimates required Pomodoro sessions and tracks completed work.</p>
+          <p>Three principles guided development: the published app cannot call AI models or require API keys; sample videos and playlists cannot overwrite users' preferences; and streaming integrations must respect YouTube's and Spotify's embedded-player requirements. I do not hide Spotify's player, bypass advertisements, or play YouTube videos as hidden background audio.</p></div></section>
+        <section><span class="num">IV.</span><div><h3>How I Tested It</h3>
+          <p>Claude tested changes in a simulated browser and reviewed six screen sizes, identifying seven layout problems, primarily on iPads and smaller phones. I corrected and retested them.</p>
+          <p>Because Claude's environment could not access YouTube or Spotify, I independently tested actual videos, playlists, and sounds on my iPhone, iPad, and MacBook. This let me verify features that simulated testing could not fully evaluate.</p></div></section>
+        <section><span class="num">V.</span><div><h3>What I Changed</h3>
+          <p>I added Spotify after a friend suggested that she preferred studying with her own playlists. I incorporated Spotify links into the existing input field and released the update as Focus Tube 2.0. Testing revealed that Spotify played only 30-second previews unless users logged into the same browser, so I added an explanation beneath the player.</p>
+          <p>I also fixed playback and preference issues. The app initially saved sample videos as user preferences, so it reopened on an old Bob Ross video instead of the default starry sky. I excluded samples from saved preferences and cleared previously stored samples. I corrected interruptions when switching between streaming platforms and redesigned the rain sound after discovering it resembled television static.</p>
+          <p>Finally, I reorganized the toolbar, shortened the tutorial from seven pages to five, and adjusted spacing to prevent overlap with phone camera cutouts and tablet status bars. I also disabled accidental webpage zooming while preserving pinch gestures for decorations.</p></div></section>
+        <section><span class="num">VI.</span><div><h3>Limits and Supervision</h3>
+          <p>YouTube and Spotify control their embedded players, so I cannot guarantee uninterrupted playback, prevent removed videos, or bypass advertisements. Spotify restricts logged-out users to previews, and mobile browsers may interfere with login. Phones may also pause web audio when users switch applications or lock their screens.</p>
+          <p>The app stores settings, moods, tasks, and uploaded files locally, without account-based synchronization or backups. Before sharing updates, I test streaming links and playback across devices and open the app in a private browser window.</p></div></section>
+        <section><span class="num">VII.</span><div><h3>What This Shows</h3>
+          <p>Focus Tube demonstrates iterative product development, responsiveness to user feedback, and independent technical verification. I expanded the original YouTube-only version after identifying a need for Spotify, tested features Claude could not access, and refined the interface based on usability issues. I also developed an original brand identity, selecting a focus-frame logo and creating matching colors, loading screens, and home-screen icons.</p></div></section>
+      </div>
+    </div>
+  <nav class="pager" aria-label="Other tools"><button type="button" data-open="ex3">Previous: Eat In</button><button type="button" data-open="ex5">Next: Semesterly</button></nav>
+  </article>
+</dialog>
+
+  <!-- EXHIBIT 5 -->
+  <dialog class="writeup" id="ex5" aria-labelledby="ex5-h">
+  <button class="close" type="button" aria-label="Close write-up">Close</button>
+  <article class="exhibit">
+    <div class="ex-head">
+      <a class="hlogo" href="https://tsaccoh.github.io/Semesterly/" target="_blank" rel="noopener" title="Open on GitHub"><svg viewBox="0 0 120 120" role="img" aria-label="Semesterly logo"><rect width="120" height="120" fill="#C81E63"/><rect x="26" y="32" width="68" height="62" rx="9" fill="none" stroke="#fff" stroke-width="5"/><path d="M26 50h68" stroke="#fff" stroke-width="5"/><path d="M44 24v16M76 24v16" stroke="#fff" stroke-width="5" stroke-linecap="round"/><path d="M45 72l10 9 19-19" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <div>
+        <p class="exno">Planning &amp; Routines</p>
+        <h2 id="ex5-h">Semesterly</h2>
+        <p class="lede"><span class="num">I. Summary</span>I built Semesterly, a free semester planner for law students and other students that combines syllabi, calendars, and deadlines into one daily checklist, calendar, finals tracker, and study-time log. Students can configure it to match their classes and routines.</p>
+      </div>
+    </div>
+    <div class="ex-body">
+      <aside><div class="aside-in">
+        <h3>VIII. See It</h3>
+        <a class="btn primary" href="https://tsaccoh.github.io/Semesterly/" target="_blank" rel="noopener">Open Semesterly<small>GitHub version</small></a>
+        <a class="btn" href="https://claude.ai/artifact/LZjzWeLA2g6FNVzXdMSWx1" target="_blank" rel="noopener">Open the Claude version<small>Claude artifact</small></a>
+      </div></aside>
+      <div class="sections">
+        <figure class="showcase">
+          <div class="dev dev-ipad dev-solo" data-switch>
+            <div class="screens-tabs" role="group" aria-label="Choose a screen"><button type="button" aria-pressed="true" data-i="0">Semester Setup</button><button type="button" aria-pressed="false" data-i="1">Daily Routine</button><button type="button" aria-pressed="false" data-i="2">Office Hours</button></div>
+            <div class="ipad"><span class="cam" aria-hidden="true"></span><div class="screen"><img src="images/semesterly-setup.jpg" alt="Semesterly on iPad: the Set up your planner screen with term dates, days with no class, and a class card with meeting days, times, and policies" width="1200" height="900" loading="lazy" data-cap="Semester setup: dates, classes, and policies, on iPad"><img src="images/semesterly-routine.jpg" alt="Semesterly on iPad: the Daily routine tab with an exercise log, a Pomodoro work timer, and morning and evening habits with Now buttons" width="1200" height="900" loading="lazy" hidden data-cap="Daily routine with habit logging and a work timer, on iPad"><img src="images/semesterly-office.jpg" alt="Semesterly on iPad: the Office hours tab with a card for each class showing booking, location, what to ask, and a Went this week checkbox" width="1200" height="900" loading="lazy" hidden data-cap="Office hours planner for each class, on iPad"></div></div>
+            <p class="devcap">Semester setup: dates, classes, and policies, on iPad</p>
+          </div>
+        </figure>
+
+        <section><span class="num">II.</span><div><h3>The Problem</h3>
+          <p>Students often manage their semesters across disconnected platforms: syllabi on Canvas or Lexis, deadlines in calendars, readings in emails, and paper and outline progress in their heads. General-purpose planners rarely accommodate academic tasks such as reading assignments, outline progress, or paper word counts, forcing students to rebuild their schedules each week. At the start of the semester, I used Claude to build a comprehensive planner that centralized all of my tasks and tracked my daily habits. Semesterly is the blank, customizable version that students can configure for their own semesters.</p></div></section>
+        <section><span class="num">III.</span><div><h3>What I Built</h3>
+          <p>I used Claude Code to adapt my private planner into a single-page web app, published through GitHub Pages and as a Claude artifact. Its five main features are (1) Setup, where users can enter their classes and important deadlines, upload syllabi, and report their goals for sleep and exercise. (2) Habit Tracker. I built this feature to allow users to log and monitor daily activities, while an Insights tab helps them see how their routines align with productivity. (3) Customizable Project Trackers. I included a setting that lets users add and edit project trackers aligned with their goals. (4) Time Tracker: I included a Pomodoro timer, stopwatch, and manual-entry option that allows users to track time spent on certain tasks by class.</p></div></section>
+        <section><span class="num">IV.</span><div><h3>How I Tested It</h3>
+          <p>I have been testing my personal planner since late September. Since then, I have spotted several areas for improvement, such as improving organization by sorting the key features into separate tabs. In hindsight, this was very helpful because by the time I converted my personal planner into the public Semesterly tool, I had already fixed many of the issues I noticed.</p>
+          <p>I then used Claude's simulated browser to test Semesterly. It completed Setup, enabled all four finals trackers, imported sample calendar and spreadsheet files, navigated all nine tabs, and recorded study time and project progress. The imports correctly captured four dated deadlines and one meeting, assigned them to the right classes, and skipped an undated row and recurring meeting. Testing also exposed a crash when I disabled a finals tracker. Claude fixed it, and the follow-up test ran without errors.</p>
+          <p>Finally, I tested Semesterly myself by re-uploading syllabi, reading assignments, and calendar screenshots from my private planner. I compared the extracted information against my existing checklist to identify incorrect dates, miscategorized items, omissions, and duplicates.</p></div></section>
+        <section><span class="num">V.</span><div><h3>What I Changed</h3>
+          <p>I added manual time entry and a "Fix time with Claude" feature to correct sessions in plain language. I also fixed an issue where completed assignments disappeared from the timer. Rather than cluttering the interface by displaying finished tasks, I corrected their completion status and kept them hidden.</p></div></section>
+        <section><span class="num">VI.</span><div><h3>Limits and Supervision</h3>
+          <p>One limitation I have noticed is that the planner data stays in the browser on the user's device. This means that clearing browser data or switching devices can erase it, so users should back up the planner regularly. After each revision, I open the new version in a private browser window to check the first-time user experience because my browser stores data from prior uses.</p></div></section>
+        <section><span class="num">VII.</span><div><h3>What This Shows</h3>
+          <p>I was able to demonstrate four skills by building this tool: (1) Product development: I transformed a personal tool into a customizable planner for general use; (2) Verification: I combined simulated Claude testing with independent checks of the live site; (3) Privacy-conscious design: I separated core functionality from optional AI features that could compromise user privacy; and (4) User-centered design: I built this tool from the perspective of a busy, stressed law student and added features that made my life easier. The end result is a tool that other students and professionals can adapt to make their own lives easier.</p></div></section>
+      </div>
+    </div>
+  <nav class="pager" aria-label="Other tools"><button type="button" data-open="ex4">Previous: Focus Tube</button><button type="button" data-open="ex6">Next: Curl Care</button></nav>
+  </article>
+</dialog>
+
+  <!-- EXHIBIT 6 -->
+  <dialog class="writeup" id="ex6" aria-labelledby="ex6-h">
+  <button class="close" type="button" aria-label="Close write-up">Close</button>
+  <article class="exhibit">
+    <div class="ex-head">
+      <a class="hlogo" href="https://tsaccoh.github.io/Curl-Care-/" target="_blank" rel="noopener" title="Open on GitHub"><svg viewBox="0 0 120 120" role="img" aria-label="Curl Care logo"><rect width="120" height="120" fill="#5B2346"/><path d="M60 96c-16 0-26-10-26-23 0-11 8-19 18-19 8 0 14 6 14 13 0 6-4 10-9 10-4 0-7-3-7-6" fill="none" stroke="#F7C9DC" stroke-width="6" stroke-linecap="round"/><path d="M60 96c16 0 26-10 26-23" fill="none" stroke="#F7C9DC" stroke-width="6" stroke-linecap="round"/><path d="M78 22c7 10 11 16 11 21a11 11 0 0 1-22 0c0-5 4-11 11-21z" fill="#7FC4E8"/></svg></a>
+      <div>
+        <p class="exno">Planning &amp; Routines</p>
+        <h2 id="ex6-h">Curl Care Hair Progress Tracker</h2>
+        <p class="lede"><span class="num">I. Summary</span>I built Curl Care, a tracker and checklist, to simplify my haircare routine and improve my length retention. This tool sorted core parts of my routine into a washday checklist, monthly progress log, water tracker, and daily "hair weather" forecast.</p>
+      </div>
+    </div>
+    <div class="ex-body">
+      <aside><div class="aside-in">
+        <h3>VIII. See It</h3>
+        <a class="btn primary" href="https://tsaccoh.github.io/Curl-Care-/" target="_blank" rel="noopener">Open Curl Care<small>GitHub version</small></a>
+        <a class="btn" href="https://claude.ai/artifact/BTWSRPb7GEbirKbMvReMBG" target="_blank" rel="noopener">Open the Claude version<small>Claude artifact</small></a>
+      </div></aside>
+      <div class="sections">
+        <figure class="showcase">
+          <div class="dev dev-ipad dev-solo" data-switch>
+            <div class="screens-tabs" role="group" aria-label="Choose a screen"><button type="button" aria-pressed="true" data-i="0">Weather &amp; Water Intake Tracker</button><button type="button" aria-pressed="false" data-i="1">Wash Day Checklist</button></div>
+            <div class="ipad"><span class="cam" aria-hidden="true"></span><div class="screen"><img src="images/curl-care-dashboard.jpg" alt="Curl Care on iPad: weekly progress counts, a Hair weather card showing a 57 degree dew point marked Comfortable with tips, and a water tracker with Owala, bottle, and glass buttons" width="1200" height="900" loading="lazy" data-cap="Hair weather and water intake, on iPad"><img src="images/curl-care-checklist.jpg" alt="Curl Care on iPad: the wash-day checklist with timed steps totaling 1 hour 5 minutes, weekday habits, and monthly care with a stretched length check" width="1200" height="900" loading="lazy" hidden data-cap="Timed wash-day checklist and monthly care, on iPad"></div></div>
+            <p class="devcap">Hair weather and water intake, on iPad</p>
+          </div>
+        </figure>
+
+        <section><span class="num">II.</span><div><h3>The Problem</h3>
+          <p>The more I wore my hair out naturally, the harder it became to track which products worked and for how long. I also wanted to simplify my haircare routine, so I could wash my hair more often and keep it consistently moisturized.</p></div></section>
+        <section><span class="num">III.</span><div><h3>What I Built</h3>
+          <p>With Claude, I wrote a regimen based on my hair, my products and growth research. I then built Operation Hair Care as a single web page and published it as a private Claude artifact that saves my progress. I organized it around five features. (1) Weekly checklist. I broke wash day into five steps, timed each one, and had the page total my wash-day time. I added a weekday habit tracker and a tracker for nights when I protected my hair with a bonnet. (2) Hair Weather. I connected live AccuWeather data with Claude's plug-in feature so the page sorts each day by dew point, from "Dry air" to "Very humid," and gives me specific tips, such as sealing my ends on dry days and skipping spritzing on humid ones. (3) Water Tracker. To track water intake, I added buttons for my 24 oz Owala, a bottle, or a glass to fill an animated bottle toward the goal of 2 liters a day. (4) Monthly Photo Progress. I included a section to upload monthly hair photos to compare progress.</p>
+          <p>I set three rules for my build. (1) It follows my real routine and products. (2) I can measure every step in minutes, ounces, inches or photos. (3) It responds to the weather, because conditions change what my hair needs.</p></div></section>
+        <section><span class="num">IV.</span><div><h3>How I Tested It</h3>
+          <p>I have used the checklist mostly every week since late September. Daily use showed me where it did match how I care for my hair. My original regimen described a wash day I no longer followed, so I rewrote the steps. I also had Claude test each feature at phone width, since I mostly use my phone: weather loading, water buttons and undo, week and month navigation, and photo uploads.</p></div></section>
+        <section><span class="num">V.</span><div><h3>What I Changed</h3>
+          <p>I updated the wash-day steps to my current routine and added timing, so I can see whether my changes save time. After noticing that my iPhone HEIC photos wouldn't upload, I had Claude resize the photos before saving and tell me how to change my camera settings when it could not read an upload. Moreover, I made a separate public snapshot. Visitors can tick boxes, but their changes are saved only in their own browser without disturbing my own progress.</p></div></section>
+        <section><span class="num">VI.</span><div><h3>Limits and Supervision</h3>
+          <p>My routine changes based on what my hair needs, so I have to review the checklist each month and update any step that no longer matches what I actually do. A more automated version of the tool could be nice.</p></div></section>
+        <section><span class="num">VII.</span><div><h3>What This Shows</h3>
+          <p>This project demonstrates my ability to turn research into a personal app that can simplify my hair routine. I translated research on hair growth and length retention into specific daily, weekly and monthly steps I can check off.</p></div></section>
+      </div>
+    </div>
+  <nav class="pager" aria-label="Other tools"><button type="button" data-open="ex5">Previous: Semesterly</button><span></span></nav>
+  </article>
+</dialog>
+
+<script>
+(function(){
+  document.querySelectorAll("[data-switch]").forEach(function(fig){
+    var shots=fig.querySelectorAll("[data-cap]"), cap=fig.querySelector(".devcap"), btns=fig.querySelectorAll(".screens-tabs button");
+    btns.forEach(function(b){ b.addEventListener("click",function(){
+      var i=+b.getAttribute("data-i");
+      shots.forEach(function(sh,j){ sh.hidden=(j!==i); });
+      btns.forEach(function(x){ x.setAttribute("aria-pressed", x===b?"true":"false"); });
+      if(cap) cap.textContent=shots[i].getAttribute("data-cap");
+    });});
+  });
+})();
+(function(){
+  var cb=document.getElementById("copy-email");
+  if(cb) cb.addEventListener("click",function(){
+    var t="TKSaccoh1@gmail.com";
+    function done(){cb.textContent="Email Copied";setTimeout(function(){cb.textContent="Copy Email";},2000);}
+    try{navigator.clipboard.writeText(t).then(done,function(){cb.textContent=t;});}catch(e){cb.textContent=t;}
+  });
+})();
+(function(){
+  var open=null;
+  function show(id){
+    var d=document.getElementById(id); if(!d||typeof d.showModal!=="function") return;
+    if(open&&open!==d) open.close();
+    if(!d.open) d.showModal();
+    d.scrollTop=0; open=d;
+    try{ if(location.hash!=="#"+id) location.hash=id; }catch(e){}
+  }
+  document.addEventListener("click",function(e){
+    var b=e.target.closest("[data-open]"); if(b){ show(b.getAttribute("data-open")); return; }
+    if(e.target.closest(".close")){ e.target.closest("dialog").close(); return; }
+    if(e.target.tagName==="DIALOG"){ e.target.close(); }
+  });
+  document.querySelectorAll("dialog.writeup").forEach(function(d){
+    d.addEventListener("close",function(){
+      if(open===d){ open=null; try{ history.replaceState(null,"",location.pathname+location.search); }catch(e){} }
+      var t=document.querySelector('[data-open="'+d.id+'"]'); if(t) t.focus();
+    });
+  });
+  function fromHash(){ var h=location.hash.slice(1); if(/^ex[1-6]$/.test(h)) show(h); else if(open) open.close(); }
+  window.addEventListener("hashchange",fromHash); fromHash();
+})();
+document.querySelectorAll("figure.shot img").forEach(function(img){
+  function drop(){var f=img.closest("figure"); if(f) f.hidden=true;}
+  if(img.complete && img.naturalWidth===0) drop(); else img.addEventListener("error",drop);
+});
+</script>
+
+<script>
+document.querySelectorAll("[data-more]").forEach(function(b){
+  b.addEventListener("click",function(){
+    var t=document.getElementById(b.getAttribute("data-more")); var open=t.classList.toggle("clamp-3")===false;
+    b.textContent=open?"Show Less":"…see more"; b.setAttribute("aria-expanded",open?"true":"false");
+  });
+});
+</script>
+<script>
+(function(){
+  document.querySelectorAll(".showmore").forEach(function(b){
+    b.addEventListener("click",function(){
+      var open=b.getAttribute("aria-expanded")!=="true", n=b.getAttribute("data-n");
+      b.parentNode.querySelectorAll(".quotes .extra").forEach(function(li){ li.hidden=!open; });
+      b.setAttribute("aria-expanded",open?"true":"false");
+      b.textContent=open?"Show Less":("Show "+n+" More Example"+(n>1?"s":""));
+    });
+  });
+})();
+</script>
+<script>
+(function(){
+  var t=[].slice.call(document.querySelectorAll('.ha-tabs [role="tab"]'));
+  function sel(x,f){ t.forEach(function(b){var on=b===x;b.setAttribute("aria-selected",on?"true":"false");b.tabIndex=on?0:-1;document.getElementById(b.getAttribute("aria-controls")).hidden=!on;}); if(f) x.focus(); }
+  t.forEach(function(b,i){ b.addEventListener("click",function(){sel(b);}); b.addEventListener("keydown",function(e){ if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault(); sel(t[(i+(e.key==="ArrowRight"?1:-1)+t.length)%t.length],true);} }); });
+  try{ var ua=navigator.userAgent||""; if(/Android/i.test(ua)) sel(t[1]); else if(!/iPhone|iPad|iPod|Macintosh/i.test(ua)||(/Macintosh/i.test(ua)&&!("ontouchend" in document))) { if(!/iPhone|iPad|iPod/i.test(ua) && !(/Macintosh/i.test(ua)&&"ontouchend" in document)) sel(t[2]); } }catch(e){}
+})();
+</script>
+<script>
+(function(){
+  var b=document.getElementById("avatar-open"), d=document.getElementById("photo-view");
+  if(!b||!d||typeof d.showModal!=="function") return;
+  b.addEventListener("click",function(){ d.showModal(); });
+  d.querySelector(".pv-close").addEventListener("click",function(){ d.close(); });
+  d.addEventListener("click",function(e){ if(e.target===d) d.close(); });
+  d.addEventListener("close",function(){ b.focus(); });
+})();
+</script>
+</body>
+</html>
